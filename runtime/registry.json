@@ -944,5 +944,58 @@
       "description": "Visualize target assets and findings",
       "routes": []
     }
+  },
+  "tech_routes": {
+    "spring": [
+      "ssrf",
+      "ssti"
+    ],
+    "springboot": [
+      "ssrf",
+      "ssti"
+    ],
+    "actuator": [
+      "ssrf",
+      "ssti"
+    ],
+    "graphql": [
+      "graphql"
+    ],
+    "wordpress": [
+      "lfi",
+      "sqli",
+      "xss"
+    ],
+    "jenkins": [
+      "ssrf",
+      "ssti"
+    ],
+    "grafana": [
+      "lfi",
+      "ssrf"
+    ],
+    "aspnet": [
+      "aspnet",
+      "aspnet-viewstate"
+    ],
+    "viewstate": [
+      "aspnet-viewstate"
+    ],
+    "iis": [
+      "aspnet",
+      "lfi"
+    ],
+    "kubernetes": [
+      "ssrf"
+    ],
+    "swagger": [
+      "api-testing"
+    ],
+    "firebase": [
+      "api-testing"
+    ],
+    "s3": [
+      "ssrf"
+    ]
   }
 }

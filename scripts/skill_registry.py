@@ -27,6 +27,14 @@ SKILLS_RUNTIME = ROOT / ".agents" / "skills"
 
 TOKEN_RE = re.compile(r"[a-z0-9]+")
 
+# Generic words a hunter types that must not score skills by themselves.
+# Without this, "testing" matches every skill whose name is "... Testing",
+# so the real skill gets buried (the poison-token bug).
+STOPWORDS = {
+    "testing", "test", "on", "the", "a", "an", "with", "for", "in", "of",
+    "to", "and", "or", "via", "endpoint", "app", "using",
+}
+
 
 def _load_registry() -> dict:
     if not REGISTRY_PATH.exists():
@@ -81,6 +89,11 @@ def check(registry: dict) -> list[str]:
             if sid not in skills:
                 problems.append(f"route '{route}' -> unknown skill '{sid}'")
 
+    for tech, sids in registry.get("tech_routes", {}).items():
+        for sid in sids:
+            if sid not in skills:
+                problems.append(f"tech_route '{tech}' -> unknown skill '{sid}'")
+
     for aid, meta in agents.items():
         f = ROOT / meta.get("file", "")
         if not f.exists():
@@ -108,32 +121,54 @@ def check(registry: dict) -> list[str]:
     return problems
 
 
+def match_tech_tokens(registry: dict, scenario: str) -> list[str]:
+    """Tech tokens present in the scenario (spring, actuator, viewstate, ...)."""
+    low = f" {scenario.strip().lower()} "
+    hits = []
+    for tech in registry.get("tech_routes", {}):
+        if re.search(rf"(?<![a-z0-9]){re.escape(tech.lower())}(?![a-z0-9])", low):
+            hits.append(tech)
+    return hits
+
+
+def _merge_tech(sids: list[str], registry: dict, scenario: str) -> list[str]:
+    """Append tech-route skills for tech tokens found in the scenario (known only)."""
+    out = list(sids)
+    skills = registry.get("skills", {})
+    for tech in match_tech_tokens(registry, scenario):
+        for sid in registry.get("tech_routes", {}).get(tech, []):
+            if sid in skills and sid not in out:
+                out.append(sid)
+    return out
+
+
 def resolve(registry: dict, scenario: str) -> list[str]:
-    """Ordered skill ids for a scenario. Exact route -> alias -> fuzzy tokens."""
+    """Ordered skill ids. Exact route -> alias -> fuzzy (stopword-filtered,
+    alias-folded) -> tech tokens. Generic words (STOPWORDS) never score; aliases
+    carry the richest vocabulary so documented scenarios resolve."""
     scenario = scenario.strip().lower()
     routes = registry.get("routes", {})
     skills = registry.get("skills", {})
 
     if scenario in routes:
-        return list(routes[scenario])
+        return _merge_tech(list(routes[scenario]), registry, scenario)
 
     if scenario in registry.get("aliases", {}):
         sid = registry["aliases"][scenario]
         for route, sids in routes.items():
             if sid in sids:
-                return list(sids)
-        return [sid]
+                return _merge_tech(list(sids), registry, scenario)
+        return _merge_tech([sid], registry, scenario)
 
-    q = _tokens(scenario)
-    if not q:
-        return []
+    q = _tokens(scenario) - STOPWORDS
     best: list[tuple[int, str]] = []
     for sid, meta in skills.items():
-        score = len(q & _tokens(sid, meta["name"], *meta.get("tags", [])))
+        score = len(q & _tokens(sid, meta["name"], *meta.get("tags", []),
+                                *meta.get("aliases", [])))
         if score:
             best.append((score, sid))
     best.sort(key=lambda t: (-t[0], t[1]))
-    return [sid for _, sid in best]
+    return _merge_tech([sid for _, sid in best], registry, scenario)
 
 
 def resolve_with_options(

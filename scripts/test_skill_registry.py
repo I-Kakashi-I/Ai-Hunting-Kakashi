@@ -205,5 +205,28 @@ class TestFrontmatter(unittest.TestCase):
             self.assertIn(f"name: {meta['name']}", fm, f"{sid}: frontmatter name mismatch")
 
 
+class TestResolverQuality(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.registry = sr._load_registry()
+
+    def test_class_with_no_exact_route_resolves_to_own_skill(self):
+        for scenario, expected in [("xxe", "xxe"), ("cors misconfiguration", "cors"),
+                                   ("command injection", "windows-command-injection")]:
+            sids = sr.resolve(self.registry, scenario)
+            self.assertIn(expected, sids, f"{scenario} -> {sids}")
+
+    def test_poison_token_does_not_bury_right_skill(self):
+        sids = sr.resolve(self.registry, "idor-testing on user profile endpoint")
+        self.assertEqual(sids[0], "idor")
+
+    def test_generic_testing_word_is_a_stopword(self):
+        self.assertEqual(sr.resolve(self.registry, "testing"), [])
+
+    def test_tech_token_pulls_tech_route(self):
+        sids = sr.resolve(self.registry, "spring boot actuator exposed")
+        self.assertTrue(any(s in sids for s in ("rce", "ssrf")), sids)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
