@@ -26,9 +26,12 @@ class TestRegistryIntegrity(unittest.TestCase):
         self.assertEqual(problems, [], f"registry problems: {problems}")
 
     def test_skill_count_within_budget(self):
+        # Budget raised from (10, 20) after importing BugBountyRunner's vuln +
+        # workflow playbooks plus the foundation skills. Catalog growth is
+        # intentional; lazy per-task skill loading keeps per-agent token cost down.
         n = len(self.registry["skills"])
-        self.assertGreaterEqual(n, 10)
-        self.assertLessEqual(n, 20)
+        self.assertGreaterEqual(n, 20)
+        self.assertLessEqual(n, 45)
 
     def test_all_aliases_bidirectional(self):
         for alias, sid in self.registry["aliases"].items():
@@ -37,7 +40,7 @@ class TestRegistryIntegrity(unittest.TestCase):
 
     def test_phases_and_severities_valid(self):
         for sid, meta in self.registry["skills"].items():
-            self.assertIn(meta["phase"], ("recon", "exploit"))
+            self.assertIn(meta["phase"], ("recon", "exploit", "triage", "foundation"))
             self.assertIn(meta["severity"], ("info", "low", "medium", "high", "critical"))
 
     def test_routes_reference_known_skills(self):

@@ -347,6 +347,193 @@
         "filesystem",
         "rce"
       ]
+    },
+    "aspnet": {
+      "name": "ASP.NET / ASP.NET Core",
+      "file": "skills/aspnet.md",
+      "phase": "exploit",
+      "severity": "high",
+      "aliases": [
+        "aspnet",
+        "asp-net",
+        "aspnetcore",
+        "asp-net-core",
+        "viewstate",
+        "machinkey",
+        "swashbuckle",
+        "kudu"
+      ],
+      "tags": [
+        "dotnet",
+        "rce",
+        "auth-bypass",
+        "path-traversal"
+      ]
+    },
+    "aspnet-viewstate": {
+      "name": "ASP.NET ViewState / MachineKey Forgery",
+      "file": "skills/aspnet-viewstate.md",
+      "phase": "exploit",
+      "severity": "critical",
+      "aliases": [
+        "machinekey",
+        "aspnet-viewstate",
+        "viewstate-deserialization"
+      ],
+      "tags": [
+        "web",
+        "deserialization",
+        "dotnet",
+        "rce"
+      ]
+    },
+    "auth-flows": {
+      "name": "Auth Flows (login / register / OTP / magic-link / password-reset / 2FA)",
+      "file": "skills/auth-flows.md",
+      "phase": "exploit",
+      "severity": "info",
+      "aliases": [
+        "auth-flows",
+        "login-flow",
+        "registration-flow",
+        "register-flow",
+        "signup-flow",
+        "otp",
+        "otp-retrieval",
+        "email-otp",
+        "sms-otp",
+        "magic-link",
+        "magic-link-login",
+        "email-verification",
+        "verify-email",
+        "account-verify",
+        "password-reset",
+        "forgot-password",
+        "reset-link",
+        "totp",
+        "2fa",
+        "two-factor",
+        "mfa-code",
+        "security-question",
+        "code-retrieval",
+        "mail-reader",
+        "gmail-imap",
+        "gmail-reader",
+        "imap-reader"
+      ],
+      "tags": [
+        "auth",
+        "identity",
+        "workflow",
+        "infra"
+      ]
+    },
+    "cache-poison": {
+      "name": "Web Cache Poisoning / Deception",
+      "file": "skills/cache-poison.md",
+      "phase": "exploit",
+      "severity": "high",
+      "aliases": [
+        "cache-poisoning",
+        "cache-poison",
+        "web-cache-deception",
+        "wcd"
+      ],
+      "tags": [
+        "web",
+        "infrastructure",
+        "cdn"
+      ]
+    },
+    "cors": {
+      "name": "CORS Misconfiguration",
+      "file": "skills/cors.md",
+      "phase": "exploit",
+      "severity": "medium",
+      "aliases": [
+        "cors",
+        "cross-origin",
+        "origin-reflection",
+        "null-origin"
+      ],
+      "tags": [
+        "web",
+        "client-side",
+        "configuration"
+      ]
+    },
+    "http-smuggling": {
+      "name": "HTTP Request Smuggling",
+      "file": "skills/http-smuggling.md",
+      "phase": "exploit",
+      "severity": "critical",
+      "aliases": [
+        "http-smuggling",
+        "request-smuggling",
+        "cl-te",
+        "te-cl",
+        "desync"
+      ],
+      "tags": [
+        "web",
+        "infrastructure",
+        "proxy"
+      ]
+    },
+    "llm-ai": {
+      "name": "LLM / AI Feature Security",
+      "file": "skills/llm-ai.md",
+      "phase": "exploit",
+      "severity": "high",
+      "aliases": [
+        "llm",
+        "llm-ai",
+        "prompt-injection",
+        "ai-security",
+        "agentic-ai",
+        "indirect-injection"
+      ],
+      "tags": [
+        "ai",
+        "llm",
+        "web"
+      ]
+    },
+    "windows-command-injection": {
+      "name": "Windows Command Injection (BatBadBut / CreateProcess batch-file quirk)",
+      "file": "skills/windows-command-injection.md",
+      "phase": "exploit",
+      "severity": "high",
+      "aliases": [
+        "batbadbut",
+        "windows-cmd-injection",
+        "cmd-exe-injection",
+        "batch-file-injection",
+        "createprocess-injection"
+      ],
+      "tags": [
+        "windows",
+        "injection",
+        "rce"
+      ]
+    },
+    "xxe": {
+      "name": "XML External Entity (XXE)",
+      "file": "skills/xxe.md",
+      "phase": "exploit",
+      "severity": "critical",
+      "aliases": [
+        "xxe",
+        "xml-external-entity",
+        "blind-xxe",
+        "oob-xxe"
+      ],
+      "tags": [
+        "web",
+        "injection",
+        "xml",
+        "filesystem"
+      ]
     }
   },
   "aliases": {
@@ -428,7 +615,73 @@
     "open-redirect": "open-redirect",
     "race-condition": "race-condition",
     "business-logic": "business-logic",
-    "file-upload": "file-upload"
+    "file-upload": "file-upload",
+    "aspnet": "aspnet",
+    "asp-net": "aspnet",
+    "aspnetcore": "aspnet",
+    "asp-net-core": "aspnet",
+    "viewstate": "aspnet",
+    "machinkey": "aspnet",
+    "swashbuckle": "aspnet",
+    "kudu": "aspnet",
+    "machinekey": "aspnet-viewstate",
+    "aspnet-viewstate": "aspnet-viewstate",
+    "viewstate-deserialization": "aspnet-viewstate",
+    "auth-flows": "auth-flows",
+    "login-flow": "auth-flows",
+    "registration-flow": "auth-flows",
+    "register-flow": "auth-flows",
+    "signup-flow": "auth-flows",
+    "otp": "auth-flows",
+    "otp-retrieval": "auth-flows",
+    "email-otp": "auth-flows",
+    "sms-otp": "auth-flows",
+    "magic-link": "auth-flows",
+    "magic-link-login": "auth-flows",
+    "email-verification": "auth-flows",
+    "verify-email": "auth-flows",
+    "account-verify": "auth-flows",
+    "password-reset": "auth-flows",
+    "forgot-password": "auth-flows",
+    "reset-link": "auth-flows",
+    "totp": "auth-flows",
+    "2fa": "auth-flows",
+    "two-factor": "auth-flows",
+    "mfa-code": "auth-flows",
+    "security-question": "auth-flows",
+    "code-retrieval": "auth-flows",
+    "mail-reader": "auth-flows",
+    "gmail-imap": "auth-flows",
+    "gmail-reader": "auth-flows",
+    "imap-reader": "auth-flows",
+    "cache-poisoning": "cache-poison",
+    "cache-poison": "cache-poison",
+    "web-cache-deception": "cache-poison",
+    "wcd": "cache-poison",
+    "cors": "cors",
+    "cross-origin": "cors",
+    "origin-reflection": "cors",
+    "null-origin": "cors",
+    "http-smuggling": "http-smuggling",
+    "request-smuggling": "http-smuggling",
+    "cl-te": "http-smuggling",
+    "te-cl": "http-smuggling",
+    "desync": "http-smuggling",
+    "llm": "llm-ai",
+    "llm-ai": "llm-ai",
+    "prompt-injection": "llm-ai",
+    "ai-security": "llm-ai",
+    "agentic-ai": "llm-ai",
+    "indirect-injection": "llm-ai",
+    "batbadbut": "windows-command-injection",
+    "windows-cmd-injection": "windows-command-injection",
+    "cmd-exe-injection": "windows-command-injection",
+    "batch-file-injection": "windows-command-injection",
+    "createprocess-injection": "windows-command-injection",
+    "xxe": "xxe",
+    "xml-external-entity": "xxe",
+    "blind-xxe": "xxe",
+    "oob-xxe": "xxe"
   },
   "routes": {
     "start": [
@@ -453,7 +706,8 @@
       "ssrf",
       "idor",
       "csrf",
-      "open-redirect"
+      "open-redirect",
+      "cors"
     ],
     "api": [
       "api-testing",
@@ -461,30 +715,38 @@
       "idor",
       "auth-bypass",
       "jwt",
-      "business-logic"
+      "business-logic",
+      "cors"
     ],
     "auth": [
       "auth-bypass",
       "jwt",
       "oauth",
-      "csrf"
+      "csrf",
+      "auth-flows"
     ],
     "injection": [
       "sqli",
       "ssti",
       "lfi",
-      "ssrf"
+      "ssrf",
+      "xxe",
+      "windows-command-injection"
     ],
     "client-side": [
       "xss",
       "csrf",
-      "open-redirect"
+      "open-redirect",
+      "cors"
     ],
     "server-side": [
       "sqli",
       "ssrf",
       "ssti",
-      "lfi"
+      "lfi",
+      "xxe",
+      "aspnet-viewstate",
+      "windows-command-injection"
     ],
     "concurrency": [
       "race-condition"
@@ -497,13 +759,15 @@
     "upload": [
       "file-upload",
       "lfi",
-      "ssti"
+      "ssti",
+      "xxe"
     ],
     "quick-win": [
       "open-redirect",
       "xss",
       "csrf",
-      "idor"
+      "idor",
+      "cors"
     ],
     "high-impact": [
       "sqli",
@@ -511,29 +775,66 @@
       "ssti",
       "lfi",
       "auth-bypass",
-      "file-upload"
+      "file-upload",
+      "xxe",
+      "http-smuggling",
+      "aspnet-viewstate"
     ],
     "full": [
-      "recon",
-      "subdomain-enumeration",
-      "subdomain-takeover",
-      "dorking",
       "api-testing",
-      "graphql",
-      "xss",
-      "sqli",
-      "ssrf",
-      "idor",
+      "aspnet",
+      "aspnet-viewstate",
       "auth-bypass",
-      "jwt",
-      "oauth",
+      "auth-flows",
+      "business-logic",
+      "cache-poison",
+      "cors",
       "csrf",
+      "dorking",
+      "file-upload",
+      "graphql",
+      "http-smuggling",
+      "idor",
+      "jwt",
       "lfi",
-      "ssti",
+      "llm-ai",
+      "oauth",
       "open-redirect",
       "race-condition",
-      "business-logic",
-      "file-upload"
+      "recon",
+      "sqli",
+      "ssrf",
+      "ssti",
+      "subdomain-enumeration",
+      "subdomain-takeover",
+      "windows-command-injection",
+      "xss",
+      "xxe"
+    ],
+    "infrastructure": [
+      "http-smuggling",
+      "cache-poison",
+      "cors",
+      "subdomain-takeover"
+    ],
+    "ai": [
+      "llm-ai"
+    ],
+    "chain": [
+      "ssrf",
+      "xss",
+      "idor"
+    ],
+    "unconventional": [
+      "ssrf",
+      "http-smuggling"
+    ],
+    "rce": [
+      "aspnet-viewstate",
+      "windows-command-injection",
+      "ssti",
+      "file-upload",
+      "sqli"
     ]
   },
   "agents": {
