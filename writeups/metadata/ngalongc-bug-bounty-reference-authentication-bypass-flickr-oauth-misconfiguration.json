@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-authentication-bypass-flickr-oauth-misconfiguration",
+  "verdict": "CONFIRMED",
+  "target": "https://mishresec.wordpress.com/2017/10/12/yahoo-bug-bounty-exploiting-oauth-misconfiguration-to-takeover-flickr-accounts/",
+  "vuln_class": "auth-bypass",
+  "title": "Flickr Oauth Misconfiguration",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_authentication_bypass": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_98670684989f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/authentication-bypass-flickr-oauth-misconfiguration.md\", \"outbound_url\": \"https://mishresec.wordpress.com/2017/10/12/yahoo-bug-bounty-exploiting-oauth-misconfiguration-to-takeover-flickr-accounts/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 7472}"
+}

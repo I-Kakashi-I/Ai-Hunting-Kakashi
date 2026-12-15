@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-race-condition-hacking-starbuck-for-unlimited-money",
+  "verdict": "CONFIRMED",
+  "target": "https://sakurity.com/blog/2015/05/21/starbucks.html",
+  "vuln_class": "race-condition",
+  "title": "Hacking Starbuck for unlimited money",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_race_condition": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_86e25fda1da7": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/race-condition-hacking-starbuck-for-unlimited-money.md\", \"outbound_url\": \"https://sakurity.com/blog/2015/05/21/starbucks.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3480}"
+}

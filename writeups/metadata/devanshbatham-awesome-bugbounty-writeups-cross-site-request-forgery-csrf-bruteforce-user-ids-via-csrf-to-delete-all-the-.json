@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-request-forgery-csrf-bruteforce-user-ids-via-csrf-to-delete-all-the-",
+  "verdict": "CONFIRMED",
+  "target": "https://medium.com/@armaanpathan/brute-forcing-user-ids-via-csrf-to-delete-all-users-with-csrf-attack-216ccd4d832c",
+  "vuln_class": "csrf",
+  "title": "Bruteforce user IDs via CSRF to delete all the users with CSRF attack",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_request_forgery_csrf": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_4a72872c5215": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-request-forgery-csrf-bruteforce-user-ids-via-csrf-to-delete-all-the-u.md\", \"outbound_url\": \"https://medium.com/@armaanpathan/brute-forcing-user-ids-via-csrf-to-delete-all-users-with-csrf-attack-216ccd4d832c\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2241}"
+}

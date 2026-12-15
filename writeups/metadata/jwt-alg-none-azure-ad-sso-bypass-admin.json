@@ -1,0 +1,19 @@
+{
+  "finding_id": "jwt-alg-none-azure-ad-sso-bypass-admin",
+  "target": "Sports ticketing platform using Azure AD SSO (target redacted)",
+  "vuln_class": "jwt",
+  "title": "Azure AD SSO Bypass: From Forged JWT Token to Full Administrative Access",
+  "severity": "critical",
+  "confidence": 0.9,
+  "verdict": "CONFIRMED",
+  "priority": "P1",
+  "evidence": "{\"sidecar\": \"writeups/raw/jwt-alg-none-azure-ad-sso-bypass-admin.md\", \"outbound_url\": \"https://medium.com/@BaselHossam/azure-ad-sso-bypass-from-forged-jwt-token-to-full-administrative-access-08787b9e22a1\", \"date_ingested\": \"2026-12-01\", \"body_chars\": 1516}",
+  "signals": {
+    "cat_jwt": true,
+    "src_medium": true,
+    "alg_none": true,
+    "auth_bypass": true
+  },
+  "reason": "Unauthenticated full admin takeover via forged JWT, verified end-to-end with PII exposure; triage confirmed as duplicate of an existing Critical (9.1).",
+  "reviewer": "daily-writeups-update"
+}

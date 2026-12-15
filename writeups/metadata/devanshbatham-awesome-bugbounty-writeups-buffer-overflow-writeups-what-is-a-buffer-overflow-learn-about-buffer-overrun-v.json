@@ -1,0 +1,16 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-buffer-overflow-writeups-what-is-a-buffer-overflow-learn-about-buffer-overrun-v",
+  "verdict": "CONFIRMED",
+  "target": "https://www.veracode.com/security/buffer-overflow",
+  "vuln_class": "xss",
+  "title": "WHAT IS A BUFFER OVERFLOW? LEARN ABOUT BUFFER OVERRUN VULNERABILITIES, EXPLOITS & ATTACKS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_http-header-injection": true,
+    "cat_buffer_overflow_writeups": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_2de27bc6de0f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/buffer-overflow-writeups-what-is-a-buffer-overflow-learn-about-buffer-overrun-vu.md\", \"outbound_url\": \"https://www.veracode.com/security/buffer-overflow\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6639}"
+}

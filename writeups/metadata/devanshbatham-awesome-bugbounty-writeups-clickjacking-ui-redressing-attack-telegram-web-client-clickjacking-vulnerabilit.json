@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-clickjacking-ui-redressing-attack-telegram-web-client-clickjacking-vulnerabilit",
+  "verdict": "CONFIRMED",
+  "target": "https://www.seekurity.com/blog/general/telegram-web-client-clickjacking-vulnerability/",
+  "vuln_class": "csrf",
+  "title": "Telegram WEB client clickjacking vulnerability",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_clickjacking_ui_redressing_attack": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_e9b079556bbd": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/clickjacking-ui-redressing-attack-telegram-web-client-clickjacking-vulnerability.md\", \"outbound_url\": \"https://www.seekurity.com/blog/general/telegram-web-client-clickjacking-vulnerability/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 7546}"
+}

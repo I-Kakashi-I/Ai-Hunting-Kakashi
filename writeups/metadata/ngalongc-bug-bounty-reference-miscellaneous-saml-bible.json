@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-saml-bible",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.netspi.com/attacking-sso-common-saml-vulnerabilities-ways-find/",
+  "vuln_class": "rce",
+  "title": "SAML Bible",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_saml-signature-bypass": true,
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_7de49e5ed99e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-saml-bible.md\", \"outbound_url\": \"https://blog.netspi.com/attacking-sso-common-saml-vulnerabilities-ways-find/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 25441}"
+}

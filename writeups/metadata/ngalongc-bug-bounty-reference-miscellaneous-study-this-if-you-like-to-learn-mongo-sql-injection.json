@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-study-this-if-you-like-to-learn-mongo-sql-injection",
+  "verdict": "CONFIRMED",
+  "target": "https://cirw.in/blog/hash-injection",
+  "vuln_class": "sqli",
+  "title": "Study this if you like to learn Mongo SQL Injection",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_42766e562d7b": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-study-this-if-you-like-to-learn-mongo-sql-injection.md\", \"outbound_url\": \"https://cirw.in/blog/hash-injection\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3202}"
+}

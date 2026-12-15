@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-web-app-methodologies",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.zsec.uk/ltr101-method-to-madness/",
+  "vuln_class": "xss",
+  "title": "Web App Methodologies",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_http-header-injection": true,
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_fccb315f59e7": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-web-app-methodologies.md\", \"outbound_url\": \"https://blog.zsec.uk/ltr101-method-to-madness/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 13438}"
+}

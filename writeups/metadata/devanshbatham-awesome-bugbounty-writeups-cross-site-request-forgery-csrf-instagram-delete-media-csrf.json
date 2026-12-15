@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-request-forgery-csrf-instagram-delete-media-csrf",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.darabi.me/2019/12/instagram-delete-media-csrf.html",
+  "vuln_class": "csrf",
+  "title": "Instagram delete media CSRF",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_request_forgery_csrf": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_eecc26025716": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-request-forgery-csrf-instagram-delete-media-csrf.md\", \"outbound_url\": \"https://blog.darabi.me/2019/12/instagram-delete-media-csrf.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2770}"
+}

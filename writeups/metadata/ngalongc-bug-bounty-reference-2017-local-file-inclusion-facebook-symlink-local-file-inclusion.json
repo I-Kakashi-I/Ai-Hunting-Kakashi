@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-2017-local-file-inclusion-facebook-symlink-local-file-inclusion",
+  "verdict": "CONFIRMED",
+  "target": "http://josipfranjkovic.blogspot.hk/2014/12/reading-local-files-from-facebooks.html",
+  "vuln_class": "lfi",
+  "title": "Facebook Symlink Local File Inclusion",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_2017_local_file_inclusion": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_a45eac5df739": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/2017-local-file-inclusion-facebook-symlink-local-file-inclusion.md\", \"outbound_url\": \"http://josipfranjkovic.blogspot.hk/2014/12/reading-local-files-from-facebooks.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3897}"
+}

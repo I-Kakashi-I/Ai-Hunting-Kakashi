@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-markup-impropose-sanitization",
+  "verdict": "CONFIRMED",
+  "target": "https://github.com/ChALkeR/notes/blob/master/Improper-markup-sanitization.md",
+  "vuln_class": "xss",
+  "title": "Markup Impropose Sanitization",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_sstii": true,
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_328d23b30a3e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-markup-impropose-sanitization.md\", \"outbound_url\": \"https://github.com/ChALkeR/notes/blob/master/Improper-markup-sanitization.md\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 23763}"
+}

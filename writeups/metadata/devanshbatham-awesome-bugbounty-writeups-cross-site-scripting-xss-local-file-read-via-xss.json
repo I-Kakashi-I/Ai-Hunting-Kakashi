@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-local-file-read-via-xss",
+  "verdict": "CONFIRMED",
+  "target": "http://www.noob.ninja/2017/11/local-file-read-via-xss-in-dynamically.html",
+  "vuln_class": "xss",
+  "title": "Local file read via XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_40b995dc67c5": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-local-file-read-via-xss.md\", \"outbound_url\": \"http://www.noob.ninja/2017/11/local-file-read-via-xss-in-dynamically.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5924}"
+}

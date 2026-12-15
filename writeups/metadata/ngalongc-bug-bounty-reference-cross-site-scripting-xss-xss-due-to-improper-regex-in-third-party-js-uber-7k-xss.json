@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-xss-due-to-improper-regex-in-third-party-js-uber-7k-xss",
+  "verdict": "CONFIRMED",
+  "target": "http://zhchbin.github.io/2016/09/10/A-Valuable-XSS/",
+  "vuln_class": "xss",
+  "title": "XSS due to improper regex in third party js Uber 7k XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_232bd7c514ca": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-xss-due-to-improper-regex-in-third-party-js-uber-7k-xss.md\", \"outbound_url\": \"http://zhchbin.github.io/2016/09/10/A-Valuable-XSS/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2410}"
+}

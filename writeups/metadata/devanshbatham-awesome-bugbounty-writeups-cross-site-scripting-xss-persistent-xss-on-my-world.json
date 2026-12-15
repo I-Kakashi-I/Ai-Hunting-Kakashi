@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-persistent-xss-on-my-world",
+  "verdict": "CONFIRMED",
+  "target": "https://whitton.io/archive/persistent-xss-on-myworld-ebay-com/",
+  "vuln_class": "xss",
+  "title": "Persistent XSS on my world",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_b8671b3e6491": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-persistent-xss-on-my-world.md\", \"outbound_url\": \"https://whitton.io/archive/persistent-xss-on-myworld-ebay-com/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2206}"
+}

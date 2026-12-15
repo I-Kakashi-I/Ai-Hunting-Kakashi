@@ -1,0 +1,16 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-request-forgery-csrf-bypass-facebook-csrf",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.darabi.me/2015/04/bypass-facebook-csrf.html",
+  "vuln_class": "csrf",
+  "title": "Bypass Facebook CSRF",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_http-header-injection": true,
+    "cat_cross_site_request_forgery_csrf": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_a14399d85e79": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-request-forgery-csrf-bypass-facebook-csrf.md\", \"outbound_url\": \"https://blog.darabi.me/2015/04/bypass-facebook-csrf.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 9461}"
+}

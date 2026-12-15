@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-remote-code-execution-rce-used-rce-as-root-on-marathon-instance",
+  "verdict": "CONFIRMED",
+  "target": "https://omespino.com/write-up-private-bug-bounty-usd-rce-as-root-on-marathon-instance/",
+  "vuln_class": "rce",
+  "title": "Used RCE as Root on marathon Instance",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution_rce": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_90b9bfa49fe5": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/remote-code-execution-rce-used-rce-as-root-on-marathon-instance.md\", \"outbound_url\": \"https://omespino.com/write-up-private-bug-bounty-usd-rce-as-root-on-marathon-instance/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3083}"
+}

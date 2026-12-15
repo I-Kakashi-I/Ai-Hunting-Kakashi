@@ -1,0 +1,17 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-sql-injectionsqli-sqli-in-nokia-sites",
+  "verdict": "CONFIRMED",
+  "target": "https://josipfranjkovic.blogspot.com/2013/07/sql-injections-in-nokia-sites.html",
+  "vuln_class": "sqli",
+  "title": "SQLI in Nokia Sites",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_union-select": true,
+    "tech_time-based": true,
+    "cat_sql_injection_sqli": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_a70ae53281a5": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/sql-injectionsqli-sqli-in-nokia-sites.md\", \"outbound_url\": \"https://josipfranjkovic.blogspot.com/2013/07/sql-injections-in-nokia-sites.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4426}"
+}

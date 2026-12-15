@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-the-road-to-hell-is-paved-with-saml-assertions-microsoft-vulnerabi",
+  "verdict": "CONFIRMED",
+  "target": "http://www.economyofmechanism.com/office365-authbypass.html#office365-authbypass",
+  "vuln_class": "rce",
+  "title": "The road to hell is paved with SAML Assertions, Microsoft Vulnerability",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_sstii": true,
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_3b8ad11bda07": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-the-road-to-hell-is-paved-with-saml-assertions-microsoft-vulnerabi.md\", \"outbound_url\": \"http://www.economyofmechanism.com/office365-authbypass.html#office365-authbypass\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 60027}"
+}

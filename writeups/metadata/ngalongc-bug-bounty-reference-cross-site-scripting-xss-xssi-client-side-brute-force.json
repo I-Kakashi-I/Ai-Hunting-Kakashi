@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-xssi-client-side-brute-force",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.intothesymmetry.com/2017/05/cross-origin-brute-forcing-of-saml-and.html",
+  "vuln_class": "xss",
+  "title": "XSSI, Client Side Brute Force",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_d998a9d33a13": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-xssi-client-side-brute-force.md\", \"outbound_url\": \"http://blog.intothesymmetry.com/2017/05/cross-origin-brute-forcing-of-saml-and.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6331}"
+}

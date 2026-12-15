@@ -1,0 +1,32 @@
+# Hunting checklist — 2026-12-04 three writeups
+
+Derived from the 2026-12-04 daily update (index 855). Checklist only — not a writeup, so the index stays 855.
+Rules as always: in-scope targets only, safe proof only, skill gate before any test.
+
+## 1. Missing authentication — unauthenticated .NET SOAP services expose a hidden B2B distributor directory + download analytics (High)
+Source: https://hackerone.com/reports/3794259
+Technique: Essity's production site had .NET SOAP (ASMX) services reachable with no account and no session. The distributor-directory feature was disabled in the UI, but the endpoints were still live and returned the full B2B distributor directory (business contact details), global download analytics across multiple markets, and internal infrastructure details. Disclosed by deivizzzz, resolved — Essity removed the endpoints and the origin configuration, and the reporter verified the fixes.
+- [ ] Hunt dead UI features: any feature removed, disabled, or hidden in the UI — probe the underlying service directly anyway (ASMX/WSDL, API routes, old endpoints the UI no longer links to).
+- [ ] Enumerate legacy service surfaces: `/service.asmx`, `?wsdl`, WCF/SOAP endpoints, and old API versions. A `?wsdl` that lists methods is the map — call each method unauthenticated.
+- [ ] A disabled button is not a disabled endpoint: test the service with no session at all, not just a low-privilege one. Proof = real business data returned (directory rows, analytics), not just a 200 or a version string.
+- [ ] FP check: a 200 with an error or empty result proves nothing. The finding is hidden/internal data served to an anonymous caller — and that data is a target list for phishing/social engineering plus recon for deeper attacks on the same origin, so note what it enables.
+- [ ] Chain it: any infra details leaked (hostnames, internal paths, service names) become the next recon input — feed them into subdomain/service enumeration on the same origin.
+- [ ] Maverics angle: the Strata console already showed a defense-in-depth gap where an org-deployments endpoint returns 200 `[]` instead of 403 (OBSERVATION-008) — apply the same lens to legacy/undocumented service endpoints on the console and its docs subdomains, unauthenticated first.
+
+## 2. Broken access control — IBM Bulk Entitlement Management vulnerability (Critical, 9–10)
+Source: https://hackerone.com/reports/4180378
+Technique: Improper access control on IBM's Bulk Entitlement Management functions, disclosed by 4c1dr3aper and resolved. The public report carries only IBM's program summary — no endpoint, operation, or payload is publicly detailed. The lesson is the class, not a specific path: bulk admin functions are where authorization checks are most often skipped because the UI gates them by role only.
+- [ ] Hunt bulk operations first: on any admin surface, list the bulk endpoints — assign, revoke, modify, export, bulk-create — and test each with a low-privilege account. Bulk is the pattern; single-object checks are often present where bulk checks are missing.
+- [ ] Test every verb and every bulk action separately: a bulk `assign` that 403s does not mean bulk `export` or `revoke` does. Proof = a persisted entitlement change (or a real export of entitlement data) from the low-privilege account, verified before/after.
+- [ ] Compare the single-object path against the bulk path for the same object: same entitlement, same field, different route — if the single route enforces the role and the bulk route does not, that inconsistency is the finding.
+- [ ] FP check: do not invent an endpoint from this report — there is none public. A 200 with no persisted change proves nothing, and a UI role-gate is not an authorization check. Document the negative controls (single-object 403 vs bulk result) the same way CONFIRMED-002 did.
+- [ ] Maverics angle: this is the bulk cousin of CONFIRMED-002 — re-test every owner-only action (org settings, user deletion, invitations, SSO config, deployment PATCH/DELETE) through any bulk or batch API the console exposes, with each role, not just the single-object path already proven.
+
+## 3. Information disclosure — unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass (High)
+Source: https://hackerone.com/reports/4145445
+Technique: The o2 `o2_read` AJAX endpoint on make.wordpress.org merges attacker-controlled `queryVars` into `WP_Query`. Setting `queryVars[suppress_filters]=1` disables the `posts_where` recency filter that normally limits the poll to the last 24 hours; combined with `queryVars[meta_query]` and `queryVars[posts_per_page]` it enumerates every trashed post, and the deployed build (7.2-beta1-64690) returns the full fragment (`contentRaw`, `contentFiltered`) for trashed posts to unauthenticated users. Disclosed by mrpsycho04, confirmed on make.wordpress.org/core and other Make sites; upstream o2 fixed both issues in commit 0942102 (2026-08-05, PR #248) but the production build lacked the fix.
+- [ ] Hunt client-controlled query builders: any AJAX/REST read endpoint that forwards client params into a query (WP_Query, search filters, list endpoints) — try filter-suppression flags: `suppress_filters`, `post_status`, `post__in`, `meta_query`, `posts_per_page`.
+- [ ] Test non-public statuses explicitly: trashed, draft, private, pending — request them as an anonymous caller and check whether full content fields come back, not just titles or excerpts. Proof = full unpublished content (`contentRaw`-equivalent) for a post that was never publicly viewable.
+- [ ] FP check: trashed posts are not the same as drafts — the sampled post was a draft before it was trashed, so this is unpublished content. A public post's content returned is not a finding; a trashed/draft post's full body is. Also check the deployed build, not the repo — the fix existed upstream but was not deployed.
+- [ ] Enumerate, don't just sample: once one non-public item leaks, vary pagination/meta_query to size the exposure (how many trashed items, which sites share the build) — but read only, no bulk exfiltration.
+- [ ] Maverics angle: same question for the Strata WordPress API behind CONFIRMED-001 (CORS P3) — does any read endpoint forward client-supplied query params into a filter, and does it return non-public content (drafts, audit logs, configs) to a caller who should not see it? Test status/visibility parameters on every read path, authenticated and not.

@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-sql-injection-yahoo-root-access-sql-injection-tw.yahoo.com",
+  "verdict": "CONFIRMED",
+  "target": "http://buer.haus/2015/01/15/yahoo-root-access-sql-injection-tw-yahoo-com/",
+  "vuln_class": "sqli",
+  "title": "Yahoo \u2013 Root Access SQL Injection \u2013 tw.yahoo.com",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_union-select": true,
+    "cat_sql_injection": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_becf9c6434ae": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/sql-injection-yahoo-root-access-sql-injection-tw.yahoo.com.md\", \"outbound_url\": \"http://buer.haus/2015/01/15/yahoo-root-access-sql-injection-tw-yahoo-com/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 1673}"
+}

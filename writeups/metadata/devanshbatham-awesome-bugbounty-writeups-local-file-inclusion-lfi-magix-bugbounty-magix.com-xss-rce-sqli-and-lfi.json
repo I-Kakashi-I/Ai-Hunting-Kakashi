@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-local-file-inclusion-lfi-magix-bugbounty-magix.com-xss-rce-sqli-and-lfi",
+  "verdict": "CONFIRMED",
+  "target": "https://www.rcesecurity.com/2014/04/magix-bug-bounty-magix-com-rce-sqli-and-xara-com-lfi-xss/",
+  "vuln_class": "lfi",
+  "title": "magix bugbounty magix.com XSS RCE SQLI and LFI",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_local_file_inclusion_lfi": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_bf68b28d3cb8": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/local-file-inclusion-lfi-magix-bugbounty-magix.com-xss-rce-sqli-and-lfi.md\", \"outbound_url\": \"https://www.rcesecurity.com/2014/04/magix-bug-bounty-magix-com-rce-sqli-and-xara-com-lfi-xss/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3452}"
+}

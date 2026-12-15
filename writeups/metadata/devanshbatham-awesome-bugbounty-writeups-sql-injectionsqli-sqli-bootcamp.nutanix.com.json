@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-sql-injectionsqli-sqli-bootcamp.nutanix.com",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.securitybreached.org/2018/09/08/sqli-bootcampnutanix-com-bug-bounty-poc/",
+  "vuln_class": "sqli",
+  "title": "SQLI bootcamp.nutanix.com",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_sql_injection_sqli": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_6413d11fce4d": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/sql-injectionsqli-sqli-bootcamp.nutanix.com.md\", \"outbound_url\": \"https://blog.securitybreached.org/2018/09/08/sqli-bootcampnutanix-com-bug-bounty-poc/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3930}"
+}

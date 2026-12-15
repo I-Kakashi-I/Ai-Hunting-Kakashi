@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-xssi-plain-text-reading-by-xssi",
+  "verdict": "CONFIRMED",
+  "target": "http://balpha.de/2013/02/plain-text-considered-harmful-a-cross-domain-exploit/",
+  "vuln_class": "xss",
+  "title": "Plain Text Reading by XSSI",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_prototype-pollution": true,
+    "cat_xssi": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_ceb59256d73b": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/xssi-plain-text-reading-by-xssi.md\", \"outbound_url\": \"http://balpha.de/2013/02/plain-text-considered-harmful-a-cross-domain-exploit/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 9147}"
+}

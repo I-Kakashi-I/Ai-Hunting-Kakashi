@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-stealing-local-storage-data-through-xss",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.h4rsh4d.com/2019/04/stealing-local-storage-data-through-xss.html",
+  "vuln_class": "xss",
+  "title": "Stealing local storage data through XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_b2e5c5ff9d93": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-stealing-local-storage-data-through-xss.md\", \"outbound_url\": \"http://blog.h4rsh4d.com/2019/04/stealing-local-storage-data-through-xss.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3453}"
+}

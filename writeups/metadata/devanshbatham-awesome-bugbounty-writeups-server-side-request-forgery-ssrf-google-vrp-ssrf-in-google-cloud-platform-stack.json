@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-server-side-request-forgery-ssrf-google-vrp-ssrf-in-google-cloud-platform-stack",
+  "verdict": "CONFIRMED",
+  "target": "https://ngailong.wordpress.com/2019/12/19/google-vrp-ssrf-in-google-cloud-platform-stackdriver/",
+  "vuln_class": "ssrf",
+  "title": "Google VRP SSRF in Google cloud platform stackdriver",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_server_side_request_forgery_ssrf": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_3aba92c954ad": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/server-side-request-forgery-ssrf-google-vrp-ssrf-in-google-cloud-platform-stackd.md\", \"outbound_url\": \"https://ngailong.wordpress.com/2019/12/19/google-vrp-ssrf-in-google-cloud-platform-stackdriver/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6331}"
+}

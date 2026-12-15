@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-xxe-blind-oob-xxe-at-uber-26-domains-hacked",
+  "verdict": "CONFIRMED",
+  "target": "http://nerdint.blogspot.hk/2016/08/blind-oob-xxe-at-uber-26-domains-hacked.html",
+  "vuln_class": "xxe",
+  "title": "Blind OOB XXE At UBER 26+ Domains Hacked",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_xxe-oob": true,
+    "cat_xxe": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_9164e08b1a7c": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/xxe-blind-oob-xxe-at-uber-26-domains-hacked.md\", \"outbound_url\": \"http://nerdint.blogspot.hk/2016/08/blind-oob-xxe-at-uber-26-domains-hacked.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6049}"
+}

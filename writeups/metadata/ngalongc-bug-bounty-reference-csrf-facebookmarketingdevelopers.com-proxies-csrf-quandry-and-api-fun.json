@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-csrf-facebookmarketingdevelopers.com-proxies-csrf-quandry-and-api-fun",
+  "verdict": "CONFIRMED",
+  "target": "http://philippeharewood.com/facebookmarketingdevelopers-com-proxies-csrf-quandry-and-api-fun/",
+  "vuln_class": "csrf",
+  "title": "Facebookmarketingdevelopers.com: Proxies, CSRF Quandry and API Fun",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_csrf": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_0ccb42771d8a": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/csrf-facebookmarketingdevelopers.com-proxies-csrf-quandry-and-api-fun.md\", \"outbound_url\": \"http://philippeharewood.com/facebookmarketingdevelopers-com-proxies-csrf-quandry-and-api-fun/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3956}"
+}

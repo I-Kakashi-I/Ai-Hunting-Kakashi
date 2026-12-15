@@ -1,0 +1,18 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-cors-in-action",
+  "verdict": "CONFIRMED",
+  "target": "http://www.geekboy.ninja/blog/exploiting-misconfigured-cors-cross-origin-resource-sharing/",
+  "vuln_class": "xss",
+  "title": "CORS in action",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_cors-null-origin": true,
+    "tech_cors-wildcard": true,
+    "tech_cors-credentials-abuse": true,
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_5e70dcf22be6": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-cors-in-action.md\", \"outbound_url\": \"http://www.geekboy.ninja/blog/exploiting-misconfigured-cors-cross-origin-resource-sharing/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 21645}"
+}

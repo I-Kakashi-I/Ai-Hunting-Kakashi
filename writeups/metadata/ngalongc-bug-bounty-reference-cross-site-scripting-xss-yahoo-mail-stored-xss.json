@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-yahoo-mail-stored-xss",
+  "verdict": "CONFIRMED",
+  "target": "https://klikki.fi/adv/yahoo.html",
+  "vuln_class": "xss",
+  "title": "Yahoo Mail stored XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_3e5207cfdaab": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-yahoo-mail-stored-xss.md\", \"outbound_url\": \"https://klikki.fi/adv/yahoo.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2969}"
+}

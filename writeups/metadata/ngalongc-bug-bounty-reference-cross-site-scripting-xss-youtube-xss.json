@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-youtube-xss",
+  "verdict": "CONFIRMED",
+  "target": "https://labs.detectify.com/2015/06/06/google-xss-turkey/",
+  "vuln_class": "xss",
+  "title": "Youtube XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_6cdabad6a392": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-youtube-xss.md\", \"outbound_url\": \"https://labs.detectify.com/2015/06/06/google-xss-turkey/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 7964}"
+}

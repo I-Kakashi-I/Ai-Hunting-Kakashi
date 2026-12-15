@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-xss-on-dropbox",
+  "verdict": "CONFIRMED",
+  "target": "https://www.kumar.ninja/2018/09/xss-surveydropboxcom.html",
+  "vuln_class": "xss",
+  "title": "XSS on dropbox",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_2c556cb01a48": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-xss-on-dropbox.md\", \"outbound_url\": \"https://www.kumar.ninja/2018/09/xss-surveydropboxcom.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 748}"
+}

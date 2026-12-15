@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-2fa-related-issues-instagram-account-is-reactivated-without-entering-2fa",
+  "verdict": "CONFIRMED",
+  "target": "https://bugbountypoc.com/instagram-account-is-reactivated-without-entering-2fa/",
+  "vuln_class": "auth-bypass",
+  "title": "Instagram account is reactivated without entering 2FA",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_2fa_related_issues": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_59a62baaf7be": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/2fa-related-issues-instagram-account-is-reactivated-without-entering-2fa.md\", \"outbound_url\": \"https://bugbountypoc.com/instagram-account-is-reactivated-without-entering-2fa/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5280}"
+}

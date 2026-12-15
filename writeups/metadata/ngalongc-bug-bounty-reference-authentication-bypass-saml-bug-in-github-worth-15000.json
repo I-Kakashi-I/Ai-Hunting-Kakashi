@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-authentication-bypass-saml-bug-in-github-worth-15000",
+  "verdict": "CONFIRMED",
+  "target": "http://www.economyofmechanism.com/github-saml.html",
+  "vuln_class": "auth-bypass",
+  "title": "SAML Bug in Github worth 15000",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_sstii": true,
+    "cat_authentication_bypass": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_3b8ad11bda07": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/authentication-bypass-saml-bug-in-github-worth-15000.md\", \"outbound_url\": \"http://www.economyofmechanism.com/github-saml.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 60027}"
+}

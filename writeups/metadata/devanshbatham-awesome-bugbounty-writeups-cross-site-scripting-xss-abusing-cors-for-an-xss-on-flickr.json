@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-abusing-cors-for-an-xss-on-flickr",
+  "verdict": "CONFIRMED",
+  "target": "https://whitton.io/articles/abusing-cors-for-an-xss-on-flickr/",
+  "vuln_class": "xss",
+  "title": "Abusing CORS for an XSS on flickr",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_e50775dac5fc": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-abusing-cors-for-an-xss-on-flickr.md\", \"outbound_url\": \"https://whitton.io/articles/abusing-cors-for-an-xss-on-flickr/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2777}"
+}

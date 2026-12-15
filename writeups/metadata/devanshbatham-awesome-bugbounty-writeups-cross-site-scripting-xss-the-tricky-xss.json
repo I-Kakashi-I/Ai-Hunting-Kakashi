@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-the-tricky-xss",
+  "verdict": "CONFIRMED",
+  "target": "https://smaranchand.com.np/2020/02/the-tricky-xss/",
+  "vuln_class": "xss",
+  "title": "The tricky XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_ea971e4d6acf": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-the-tricky-xss.md\", \"outbound_url\": \"https://smaranchand.com.np/2020/02/the-tricky-xss/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5368}"
+}

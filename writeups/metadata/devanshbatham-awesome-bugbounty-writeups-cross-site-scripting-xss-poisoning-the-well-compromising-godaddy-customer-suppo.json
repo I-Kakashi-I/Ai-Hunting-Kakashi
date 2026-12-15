@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-poisoning-the-well-compromising-godaddy-customer-suppo",
+  "verdict": "CONFIRMED",
+  "target": "https://thehackerblog.com/poisoning-the-well-compromising-godaddy-customer-support-with-blind-xss/index.html",
+  "vuln_class": "xss",
+  "title": "Poisoning the well compromising godaddy customer support with blind XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_e366ea43ff50": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-poisoning-the-well-compromising-godaddy-customer-suppor.md\", \"outbound_url\": \"https://thehackerblog.com/poisoning-the-well-compromising-godaddy-customer-support-with-blind-xss/index.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 11060}"
+}

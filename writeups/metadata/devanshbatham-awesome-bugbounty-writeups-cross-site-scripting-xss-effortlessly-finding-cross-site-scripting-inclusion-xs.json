@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-effortlessly-finding-cross-site-scripting-inclusion-xs",
+  "verdict": "CONFIRMED",
+  "target": "https://medium.com/bugbountywriteup/effortlessly-finding-cross-site-script-inclusion-xssi-jsonp-for-bug-bounty-38ae0b9e5c8a",
+  "vuln_class": "xss",
+  "title": "Effortlessly Finding Cross Site Scripting inclusion XSSI",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_54622899fb0f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-effortlessly-finding-cross-site-scripting-inclusion-xss.md\", \"outbound_url\": \"https://medium.com/bugbountywriteup/effortlessly-finding-cross-site-script-inclusion-xssi-jsonp-for-bug-bounty-38ae0b9e5c8a\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4355}"
+}

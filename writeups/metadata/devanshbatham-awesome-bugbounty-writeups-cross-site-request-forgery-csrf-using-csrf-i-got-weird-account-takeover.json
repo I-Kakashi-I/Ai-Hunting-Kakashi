@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-request-forgery-csrf-using-csrf-i-got-weird-account-takeover",
+  "verdict": "CONFIRMED",
+  "target": "https://flex0geek.blogspot.com/2020/02/using-csrf-i-got-weird-account-takeover.html",
+  "vuln_class": "csrf",
+  "title": "Using CSRF I got weird account takeover",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_request_forgery_csrf": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_22dc7363a9ec": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-request-forgery-csrf-using-csrf-i-got-weird-account-takeover.md\", \"outbound_url\": \"https://flex0geek.blogspot.com/2020/02/using-csrf-i-got-weird-account-takeover.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2393}"
+}

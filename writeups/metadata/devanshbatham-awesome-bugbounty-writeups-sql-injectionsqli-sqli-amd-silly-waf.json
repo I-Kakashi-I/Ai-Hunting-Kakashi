@@ -1,0 +1,16 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-sql-injectionsqli-sqli-amd-silly-waf",
+  "verdict": "CONFIRMED",
+  "target": "https://mahmoudsec.blogspot.com/2018/07/sql-injection-and-silly-waf.html",
+  "vuln_class": "sqli",
+  "title": "SQLI amd silly WAF",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_sstii": true,
+    "cat_sql_injection_sqli": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_c8a68cb03d91": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/sql-injectionsqli-sqli-amd-silly-waf.md\", \"outbound_url\": \"https://mahmoudsec.blogspot.com/2018/07/sql-injection-and-silly-waf.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 12658}"
+}

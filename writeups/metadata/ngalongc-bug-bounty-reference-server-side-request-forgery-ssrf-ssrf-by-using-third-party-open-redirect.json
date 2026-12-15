@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-server-side-request-forgery-ssrf-ssrf-by-using-third-party-open-redirect",
+  "verdict": "CONFIRMED",
+  "target": "https://buer.haus/2017/03/09/airbnb-chaining-third-party-open-redirect-into-server-side-request-forgery-ssrf-via-liveperson-chat/",
+  "vuln_class": "ssrf",
+  "title": "SSRF by using third party Open redirect",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_ssrf-redirect-chain": true,
+    "cat_server_side_request_forgery_ssrf": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_0605d0ef7e87": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/server-side-request-forgery-ssrf-ssrf-by-using-third-party-open-redirect.md\", \"outbound_url\": \"https://buer.haus/2017/03/09/airbnb-chaining-third-party-open-redirect-into-server-side-request-forgery-ssrf-via-liveperson-chat/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3297}"
+}

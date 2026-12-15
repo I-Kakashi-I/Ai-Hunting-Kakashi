@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-remote-code-execution-rce-rce-due-to-showexceptions",
+  "verdict": "CONFIRMED",
+  "target": "https://sites.google.com/view/harshjaiswalblog/rce-due-to-showexceptions",
+  "vuln_class": "rce",
+  "title": "RCE due to showexceptions",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution_rce": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_dc18645ab62f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/remote-code-execution-rce-rce-due-to-showexceptions.md\", \"outbound_url\": \"https://sites.google.com/view/harshjaiswalblog/rce-due-to-showexceptions\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2137}"
+}

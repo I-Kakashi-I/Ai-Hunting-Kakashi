@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-denial-of-service-dos-airdos",
+  "verdict": "CONFIRMED",
+  "target": "https://kishanbagaria.com/airdos/",
+  "vuln_class": "business-logic",
+  "title": "AIRDOS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_denial_of_service_dos": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_2cdeafce4939": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/denial-of-service-dos-airdos.md\", \"outbound_url\": \"https://kishanbagaria.com/airdos/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3871}"
+}

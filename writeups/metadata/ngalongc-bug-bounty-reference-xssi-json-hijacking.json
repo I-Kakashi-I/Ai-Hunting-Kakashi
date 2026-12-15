@@ -1,0 +1,17 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-xssi-json-hijacking",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.portswigger.net/2016/11/json-hijacking-for-modern-web.html",
+  "vuln_class": "xss",
+  "title": "JSON hijacking",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_xss-dom-clobbering": true,
+    "tech_prototype-pollution": true,
+    "cat_xssi": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_75e92c187b5f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/xssi-json-hijacking.md\", \"outbound_url\": \"http://blog.portswigger.net/2016/11/json-hijacking-for-modern-web.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 13162}"
+}

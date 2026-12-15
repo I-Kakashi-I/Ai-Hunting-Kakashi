@@ -1,0 +1,5 @@
+{
+  "decays": {},
+  "last_rebuild": null,
+  "description": "Per-class, per-target signal decay index. Populated by scripts/dedup_check.py and learning engine distill."
+}

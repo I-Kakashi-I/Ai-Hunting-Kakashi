@@ -1,0 +1,18 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-remote-code-execution-rce-magento-rce-local-file-read-with-low-privilege-admin-",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.scrt.ch/2019/01/24/magento-rce-local-file-read-with-low-privilege-admin-rights/",
+  "vuln_class": "rce",
+  "title": "Magento \u2013 RCE & Local File Read with low privilege admin rights",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_null-byte": true,
+    "tech_sstii": true,
+    "tech_upload-shell": true,
+    "cat_remote_code_execution_rce": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_9b99e31d738f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/remote-code-execution-rce-magento-rce-local-file-read-with-low-privilege-admin-r.md\", \"outbound_url\": \"https://blog.scrt.ch/2019/01/24/magento-rce-local-file-read-with-low-privilege-admin-rights/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 9924}"
+}

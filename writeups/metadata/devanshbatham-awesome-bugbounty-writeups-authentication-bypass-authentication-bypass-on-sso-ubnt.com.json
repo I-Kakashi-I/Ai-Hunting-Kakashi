@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-authentication-bypass-authentication-bypass-on-sso-ubnt.com",
+  "verdict": "CONFIRMED",
+  "target": "https://www.arneswinnen.net/2016/11/authentication-bypass-on-sso-ubnt-com-via-subdomain-takeover-of-ping-ubnt-com/",
+  "vuln_class": "auth-bypass",
+  "title": "Authentication bypass on SSO ubnt.com",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_authentication_bypass": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_d97c2df4ec01": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/authentication-bypass-authentication-bypass-on-sso-ubnt.com.md\", \"outbound_url\": \"https://www.arneswinnen.net/2016/11/authentication-bypass-on-sso-ubnt-com-via-subdomain-takeover-of-ping-ubnt-com/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 712}"
+}

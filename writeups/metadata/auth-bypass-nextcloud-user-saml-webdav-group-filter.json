@@ -1,0 +1,20 @@
+{
+  "confidence": 0.85,
+  "evidence": "{\"body_chars\": 1330, \"date_ingested\": \"2026-12-06\", \"outbound_url\": \"https://hackerone.com/reports/4084896\", \"sidecar\": \"writeups/raw/auth-bypass-nextcloud-user-saml-webdav-group-filter.md\"}",
+  "finding_id": "auth-bypass-nextcloud-user-saml-webdav-group-filter",
+  "priority": "P2",
+  "reason": "Disclosed HackerOne report (CVSS 8.1 per reporter): the WebDAV entry point primes an environment-variable SSO session without the administrator's group user filter that the login path enforces, so a rejected principal gets full read/write over files, calendars and address books plus a minted session token.",
+  "reviewer": "daily-writeups-update",
+  "severity": "high",
+  "signals": {
+    "auth-bypass": true,
+    "cat_auth-bypass": true,
+    "nextcloud": true,
+    "src_hackerone-hacktivity": true,
+    "user-saml": true
+  },
+  "target": "Nextcloud (user_saml app)",
+  "title": "user_saml: WebDAV entry point primes env-var SSO session without the group user filter",
+  "verdict": "CONFIRMED",
+  "vuln_class": "auth-bypass"
+}

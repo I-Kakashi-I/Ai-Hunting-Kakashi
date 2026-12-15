@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-sql-injection-yahoo-sql-injection-to-remote-code-exection-to-root-privilege",
+  "verdict": "CONFIRMED",
+  "target": "http://www.sec-down.com/wordpress/?p=494",
+  "vuln_class": "sqli",
+  "title": "Yahoo SQL Injection to Remote Code Exection to Root Privilege",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_sql_injection": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_e18ea8ce789b": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/sql-injection-yahoo-sql-injection-to-remote-code-exection-to-root-privilege.md\", \"outbound_url\": \"http://www.sec-down.com/wordpress/?p=494\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4485}"
+}

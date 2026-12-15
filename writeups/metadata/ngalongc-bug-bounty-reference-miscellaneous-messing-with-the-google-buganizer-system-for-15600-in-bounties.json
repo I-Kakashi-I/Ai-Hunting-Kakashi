@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-messing-with-the-google-buganizer-system-for-15600-in-bounties",
+  "verdict": "CONFIRMED",
+  "target": "https://medium.freecodecamp.org/messing-with-the-google-buganizer-system-for-15-600-in-bounties-58f86cc9f9a5",
+  "vuln_class": "rce",
+  "title": "Messing with the Google Buganizer System for $15,600 in Bounties",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_bc5c58c637f0": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-messing-with-the-google-buganizer-system-for-15600-in-bounties.md\", \"outbound_url\": \"https://medium.freecodecamp.org/messing-with-the-google-buganizer-system-for-15-600-in-bounties-58f86cc9f9a5\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 14804}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-remote-code-execution-rce-rce-in-duolingos-tinycards-app-from-android",
+  "verdict": "CONFIRMED",
+  "target": "https://wwws.nightwatchcybersecurity.com/2018/01/04/rce-in-duolingos-tinycards-app-for-android-cve-2017-16905/",
+  "vuln_class": "rce",
+  "title": "RCE in duolingos tinycards app from android",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution_rce": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_ba63c42ca780": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/remote-code-execution-rce-rce-in-duolingos-tinycards-app-from-android.md\", \"outbound_url\": \"https://wwws.nightwatchcybersecurity.com/2018/01/04/rce-in-duolingos-tinycards-app-for-android-cve-2017-16905/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6392}"
+}

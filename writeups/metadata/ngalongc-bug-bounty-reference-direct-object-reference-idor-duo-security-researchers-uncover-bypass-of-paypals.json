@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-direct-object-reference-idor-duo-security-researchers-uncover-bypass-of-paypals",
+  "verdict": "CONFIRMED",
+  "target": "https://duo.com/blog/duo-security-researchers-uncover-bypass-of-paypal-s-two-factor-authentication",
+  "vuln_class": "idor",
+  "title": "Duo Security Researchers Uncover Bypass of PayPal\u2019s Two-Factor Authentication",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_direct_object_reference_idor": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_bf80e48b101c": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/direct-object-reference-idor-duo-security-researchers-uncover-bypass-of-paypals.md\", \"outbound_url\": \"https://duo.com/blog/duo-security-researchers-uncover-bypass-of-paypal-s-two-factor-authentication\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 26915}"
+}

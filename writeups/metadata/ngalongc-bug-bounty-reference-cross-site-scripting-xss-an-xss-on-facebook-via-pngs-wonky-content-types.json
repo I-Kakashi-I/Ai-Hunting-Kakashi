@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-an-xss-on-facebook-via-pngs-wonky-content-types",
+  "verdict": "CONFIRMED",
+  "target": "https://whitton.io/articles/xss-on-facebook-via-png-content-types/",
+  "vuln_class": "xss",
+  "title": "An XSS on Facebook via PNGs & Wonky Content Types",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_7320430cb8a8": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-an-xss-on-facebook-via-pngs-wonky-content-types.md\", \"outbound_url\": \"https://whitton.io/articles/xss-on-facebook-via-png-content-types/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 9136}"
+}

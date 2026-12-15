@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-xss-in-uber-via-cookie",
+  "verdict": "CONFIRMED",
+  "target": "http://zhchbin.github.io/2017/08/30/Uber-XSS-via-Cookie/",
+  "vuln_class": "xss",
+  "title": "XSS in Uber via Cookie",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_http-header-injection": true,
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_f35227de2b69": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-xss-in-uber-via-cookie.md\", \"outbound_url\": \"http://zhchbin.github.io/2017/08/30/Uber-XSS-via-Cookie/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3225}"
+}

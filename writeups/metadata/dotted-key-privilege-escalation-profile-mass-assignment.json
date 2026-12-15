@@ -1,0 +1,19 @@
+{
+  "finding_id": "dotted-key-privilege-escalation-profile-mass-assignment",
+  "target": "Web application profile endpoint (private program, target redacted)",
+  "vuln_class": "privilege-escalation",
+  "title": "How a Dotted Key Led to Privilege Escalation",
+  "severity": "high",
+  "confidence": 0.8,
+  "verdict": "CONFIRMED",
+  "priority": "P2",
+  "evidence": "{\"sidecar\": \"writeups/raw/dotted-key-privilege-escalation-profile-mass-assignment.md\", \"outbound_url\": \"https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6\", \"date_ingested\": \"2026-12-01\", \"body_chars\": 1307}",
+  "signals": {
+    "cat_privilege-escalation": true,
+    "src_medium": true,
+    "mass_assignment": true,
+    "dotted_key": true
+  },
+  "reason": "Privilege escalation demonstrated end-to-end (403 to 200 on a protected endpoint); duplicate status noted, technique confirmed.",
+  "reviewer": "daily-writeups-update"
+}

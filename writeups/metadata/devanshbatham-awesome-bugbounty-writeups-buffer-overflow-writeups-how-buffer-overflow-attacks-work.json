@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-buffer-overflow-writeups-how-buffer-overflow-attacks-work",
+  "verdict": "CONFIRMED",
+  "target": "https://www.netsparker.com/blog/web-security/buffer-overflow-attacks/",
+  "vuln_class": "rce",
+  "title": "How Buffer Overflow Attacks Work",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_buffer_overflow_writeups": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_46bb23083382": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/buffer-overflow-writeups-how-buffer-overflow-attacks-work.md\", \"outbound_url\": \"https://www.netsparker.com/blog/web-security/buffer-overflow-attacks/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 13353}"
+}

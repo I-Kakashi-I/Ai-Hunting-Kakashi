@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-subdomain-takeover-subdomain-takeover-starbucks",
+  "verdict": "CONFIRMED",
+  "target": "https://0xpatrik.com/subdomain-takeover-starbucks/",
+  "vuln_class": "subdomain-takeover",
+  "title": "Subdomain takeover Starbucks",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_subdomain_takeover": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_413222779117": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/subdomain-takeover-subdomain-takeover-starbucks.md\", \"outbound_url\": \"https://0xpatrik.com/subdomain-takeover-starbucks/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3304}"
+}

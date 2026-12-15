@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-mongo-db-injection-again",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.websecurify.com/2014/08/hacking-nodejs-and-mongodb.html",
+  "vuln_class": "sqli",
+  "title": "Mongo DB Injection again",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_686f54d8e56e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-mongo-db-injection-again.md\", \"outbound_url\": \"http://blog.websecurify.com/2014/08/hacking-nodejs-and-mongodb.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 7367}"
+}

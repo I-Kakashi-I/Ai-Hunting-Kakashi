@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-stealing-access-token-facebook-access-token-stolen",
+  "verdict": "CONFIRMED",
+  "target": "https://whitton.io/articles/stealing-facebook-access-tokens-with-a-double-submit/",
+  "vuln_class": "xss",
+  "title": "Facebook Access Token Stolen",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_stealing_access_token": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_bec2ef58af58": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/stealing-access-token-facebook-access-token-stolen.md\", \"outbound_url\": \"https://whitton.io/articles/stealing-facebook-access-tokens-with-a-double-submit/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3135}"
+}

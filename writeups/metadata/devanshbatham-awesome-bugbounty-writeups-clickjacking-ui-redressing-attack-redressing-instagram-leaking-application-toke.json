@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-clickjacking-ui-redressing-attack-redressing-instagram-leaking-application-toke",
+  "verdict": "CONFIRMED",
+  "target": "https://www.seekurity.com/blog/general/redressing-instagram-leaking-application-tokens-via-instagram-clickjacking-vulnerability/",
+  "vuln_class": "csrf",
+  "title": "Redressing instagram leaking application tokens  via instagram clickjacking vulnerability",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_clickjacking_ui_redressing_attack": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_142ce22b2737": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/clickjacking-ui-redressing-attack-redressing-instagram-leaking-application-token.md\", \"outbound_url\": \"https://www.seekurity.com/blog/general/redressing-instagram-leaking-application-tokens-via-instagram-clickjacking-vulnerability/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6675}"
+}

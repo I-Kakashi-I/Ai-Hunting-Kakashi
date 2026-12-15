@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-stealing-access-token-appengine-cool-bug",
+  "verdict": "CONFIRMED",
+  "target": "https://proximasec.blogspot.hk/2017/02/a-tale-about-appengines-authentication.html",
+  "vuln_class": "open-redirect",
+  "title": "Appengine Cool Bug",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_open-redirect-chain": true,
+    "cat_stealing_access_token": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_8add072c9fad": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/stealing-access-token-appengine-cool-bug.md\", \"outbound_url\": \"https://proximasec.blogspot.hk/2017/02/a-tale-about-appengines-authentication.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5899}"
+}

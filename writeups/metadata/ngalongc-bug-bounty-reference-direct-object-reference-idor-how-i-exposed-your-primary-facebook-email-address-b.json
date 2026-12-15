@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-direct-object-reference-idor-how-i-exposed-your-primary-facebook-email-address-b",
+  "verdict": "CONFIRMED",
+  "target": "http://roy-castillo.blogspot.hk/2013/07/how-i-exposed-your-primary-facebook.html",
+  "vuln_class": "idor",
+  "title": "How I Exposed your Primary Facebook Email Address (Bug worth $4500)",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_bola": true,
+    "cat_direct_object_reference_idor": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_7d5b41745557": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/direct-object-reference-idor-how-i-exposed-your-primary-facebook-email-address-b.md\", \"outbound_url\": \"http://roy-castillo.blogspot.hk/2013/07/how-i-exposed-your-primary-facebook.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 50614}"
+}

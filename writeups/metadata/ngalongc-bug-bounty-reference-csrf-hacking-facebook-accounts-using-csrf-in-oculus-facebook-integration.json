@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-csrf-hacking-facebook-accounts-using-csrf-in-oculus-facebook-integration",
+  "verdict": "CONFIRMED",
+  "target": "https://www.josipfranjkovic.com/blog/hacking-facebook-oculus-integration-csrf",
+  "vuln_class": "csrf",
+  "title": "Hacking Facebook accounts using CSRF in Oculus-Facebook integration",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_csrf": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_527e0a5117c8": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/csrf-hacking-facebook-accounts-using-csrf-in-oculus-facebook-integration.md\", \"outbound_url\": \"https://www.josipfranjkovic.com/blog/hacking-facebook-oculus-integration-csrf\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6285}"
+}

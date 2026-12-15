@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-oracle-xss",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.shashank.co/2013/11/oracle-xss.html",
+  "vuln_class": "xss",
+  "title": "Oracle XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_8f1b610a7121": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-oracle-xss.md\", \"outbound_url\": \"http://blog.shashank.co/2013/11/oracle-xss.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 1094}"
+}

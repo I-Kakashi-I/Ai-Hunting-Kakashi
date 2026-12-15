@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-email-related-how-i-could-have-mass-uploaded-from-every-flickr-account",
+  "verdict": "CONFIRMED",
+  "target": "https://ret2got.wordpress.com/2017/10/05/how-i-could-have-mass-uploaded-from-every-flickr-account/",
+  "vuln_class": "file-upload",
+  "title": "How I could have mass uploaded from every Flickr account!",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_email_related": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_b1b37e678023": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/email-related-how-i-could-have-mass-uploaded-from-every-flickr-account.md\", \"outbound_url\": \"https://ret2got.wordpress.com/2017/10/05/how-i-could-have-mass-uploaded-from-every-flickr-account/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6946}"
+}

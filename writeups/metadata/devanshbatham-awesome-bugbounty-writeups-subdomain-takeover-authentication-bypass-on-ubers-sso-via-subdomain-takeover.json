@@ -1,0 +1,17 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-subdomain-takeover-authentication-bypass-on-ubers-sso-via-subdomain-takeover",
+  "verdict": "CONFIRMED",
+  "target": "https://www.arneswinnen.net/2017/06/authentication-bypass-on-ubers-sso-via-subdomain-takeover/",
+  "vuln_class": "subdomain-takeover",
+  "title": "Authentication bypass on uber's SSO via subdomain takeover",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_open-redirect-chain": true,
+    "tech_saml-signature-bypass": true,
+    "cat_subdomain_takeover": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_3b7c9212ebe1": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/subdomain-takeover-authentication-bypass-on-ubers-sso-via-subdomain-takeover.md\", \"outbound_url\": \"https://www.arneswinnen.net/2017/06/authentication-bypass-on-ubers-sso-via-subdomain-takeover/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 17281}"
+}

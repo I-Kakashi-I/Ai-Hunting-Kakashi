@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-business-logic-flaw-how-i-could-steal-money-from-instagram-google-and-microsoft",
+  "verdict": "CONFIRMED",
+  "target": "https://www.arneswinnen.net/2016/07/how-i-could-steal-money-from-instagram-google-and-microsoft/",
+  "vuln_class": "business-logic",
+  "title": "How I Could Steal Money from Instagram, Google and Microsoft",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_business_logic_flaw": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_17fe06e3a72c": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/business-logic-flaw-how-i-could-steal-money-from-instagram-google-and-microsoft.md\", \"outbound_url\": \"https://www.arneswinnen.net/2016/07/how-i-could-steal-money-from-instagram-google-and-microsoft/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 20772}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-story-of-parameter-specific-xss",
+  "verdict": "CONFIRMED",
+  "target": "http://www.noob.ninja/2017/09/story-of-parameter-specific-xss.html",
+  "vuln_class": "xss",
+  "title": "Story of parameter specific XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_368fd2528e38": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-story-of-parameter-specific-xss.md\", \"outbound_url\": \"http://www.noob.ninja/2017/09/story-of-parameter-specific-xss.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4036}"
+}

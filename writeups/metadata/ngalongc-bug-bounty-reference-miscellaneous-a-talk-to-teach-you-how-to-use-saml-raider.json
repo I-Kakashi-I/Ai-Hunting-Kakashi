@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-a-talk-to-teach-you-how-to-use-saml-raider",
+  "verdict": "CONFIRMED",
+  "target": "https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/somorovsky",
+  "vuln_class": "rce",
+  "title": "A talk to teach you how to use SAML Raider",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_saml-signature-bypass": true,
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_24e3a38b131b": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-a-talk-to-teach-you-how-to-use-saml-raider.md\", \"outbound_url\": \"https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/somorovsky\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 7174}"
+}

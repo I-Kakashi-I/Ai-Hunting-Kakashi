@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-brute-force-how-i-could-compromise-4-locked-instagram-accounts",
+  "verdict": "CONFIRMED",
+  "target": "https://www.arneswinnen.net/2016/03/how-i-could-compromise-4-locked-instagram-accounts/",
+  "vuln_class": "rce",
+  "title": "How I Could Compromise 4% (Locked) Instagram Accounts",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_brute_force": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_5718e34383f3": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/brute-force-how-i-could-compromise-4-locked-instagram-accounts.md\", \"outbound_url\": \"https://www.arneswinnen.net/2016/03/how-i-could-compromise-4-locked-instagram-accounts/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4710}"
+}

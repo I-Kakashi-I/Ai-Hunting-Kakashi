@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-airbnb-when-bypassing-json-encoding-xss-filter-waf-csp",
+  "verdict": "CONFIRMED",
+  "target": "https://buer.haus/2017/03/08/airbnb-when-bypassing-json-encoding-xss-filter-waf-csp-and-auditor-turns-into-eight-vulnerabilities/",
+  "vuln_class": "xss",
+  "title": "Airbnb \u2013 When Bypassing JSON Encoding, XSS Filter, WAF, CSP, and Auditor turns into Eight Vulnerabilities",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_null-byte": true,
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_d2e360239b98": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-airbnb-when-bypassing-json-encoding-xss-filter-waf-csp.md\", \"outbound_url\": \"https://buer.haus/2017/03/08/airbnb-when-bypassing-json-encoding-xss-filter-waf-csp-and-auditor-turns-into-eight-vulnerabilities/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 15201}"
+}

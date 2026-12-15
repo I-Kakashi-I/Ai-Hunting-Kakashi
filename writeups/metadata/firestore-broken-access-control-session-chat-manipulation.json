@@ -1,0 +1,19 @@
+{
+  "finding_id": "firestore-broken-access-control-session-chat-manipulation",
+  "target": "Web application backed by Google Cloud Firestore (target redacted)",
+  "vuln_class": "broken-access-control",
+  "title": "Two Vulnerabilities, One Target, and $400 in Bug Bounty Rewards: A Firestore Security Research Story",
+  "severity": "medium",
+  "confidence": 0.9,
+  "verdict": "CONFIRMED",
+  "priority": "P3",
+  "evidence": "{\"sidecar\": \"writeups/raw/firestore-broken-access-control-session-chat-manipulation.md\", \"outbound_url\": \"https://medium.com/@AhmatSembiring/two-vulnerabilities-one-target-and-400-in-bug-bounty-rewards-a-firestore-security-research-b610f748382d\", \"date_ingested\": \"2026-12-01\", \"body_chars\": 1518}",
+  "signals": {
+    "cat_broken-access-control": true,
+    "src_medium": true,
+    "firestore": true,
+    "cross_tenant": true
+  },
+  "reason": "Both findings confirmed by the program team and rewarded ($400 total) after initial triage rejection; cross-tenant impact on the P3.",
+  "reviewer": "daily-writeups-update"
+}

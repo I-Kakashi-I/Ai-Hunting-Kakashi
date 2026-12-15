@@ -1,0 +1,17 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-server-side-request-forgery-ssrf-my-first-ssrf-using-dns-rebinding",
+  "verdict": "CONFIRMED",
+  "target": "https://geleta.eu/2019/my-first-ssrf-using-dns-rebinfing/",
+  "vuln_class": "ssrf",
+  "title": "My first SSRF using DNS rebinding",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_dns-rebinding": true,
+    "tech_ssrf-metadata": true,
+    "cat_server_side_request_forgery_ssrf": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_d32b07a60160": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/server-side-request-forgery-ssrf-my-first-ssrf-using-dns-rebinding.md\", \"outbound_url\": \"https://geleta.eu/2019/my-first-ssrf-using-dns-rebinfing/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 10104}"
+}

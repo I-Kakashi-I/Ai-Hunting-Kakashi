@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-it-turns-out-every-site-uses-jquery-mobile-with-open-redirect-is-v",
+  "verdict": "CONFIRMED",
+  "target": "http://sirdarckcat.blogspot.com/2017/02/unpatched-0day-jquery-mobile-xss.html",
+  "vuln_class": "xss",
+  "title": "It turns out every site uses jquery mobile with Open Redirect is vulnerable to XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_d86e9f96067a": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-it-turns-out-every-site-uses-jquery-mobile-with-open-redirect-is-v.md\", \"outbound_url\": \"http://sirdarckcat.blogspot.com/2017/02/unpatched-0day-jquery-mobile-xss.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6309}"
+}

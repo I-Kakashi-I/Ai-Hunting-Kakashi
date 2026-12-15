@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-remote-code-execution-paypal-node.js-code-injection-rce",
+  "verdict": "CONFIRMED",
+  "target": "http://artsploit.blogspot.hk/2016/08/pprce2.html",
+  "vuln_class": "rce",
+  "title": "PayPal Node.js code injection (RCE)",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_bdd6005cfdea": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/remote-code-execution-paypal-node.js-code-injection-rce.md\", \"outbound_url\": \"http://artsploit.blogspot.hk/2016/08/pprce2.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2680}"
+}

@@ -1,0 +1,19 @@
+{
+  "finding_id": "sqli-essity-error-based-orderno-extraction",
+  "target": "Essity brand site (domain redacted in disclosure)",
+  "vuln_class": "sqli",
+  "title": "Error-based SQL injection in Essity order search via orderNo parameter",
+  "severity": "critical",
+  "confidence": 0.95,
+  "verdict": "CONFIRMED",
+  "priority": "P1",
+  "evidence": "{\"sidecar\": \"writeups/raw/sqli-essity-error-based-orderno-extraction.md\", \"outbound_url\": \"https://hackerone.com/reports/4216475\", \"date_ingested\": \"2026-12-01\", \"body_chars\": 1250}",
+  "signals": {
+    "cat_sqli": true,
+    "src_hackerone-hacktivity": true,
+    "error_based": true,
+    "data_extraction": true
+  },
+  "reason": "Disclosed HackerOne report, triaged Critical CVSS 9.4; error channel demonstrably leaked DB version, user, hostname and table names.",
+  "reviewer": "daily-writeups-update"
+}

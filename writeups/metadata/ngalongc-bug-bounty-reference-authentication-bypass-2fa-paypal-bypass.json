@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-authentication-bypass-2fa-paypal-bypass",
+  "verdict": "CONFIRMED",
+  "target": "https://henryhoggard.co.uk/blog/Paypal-2FA-Bypass",
+  "vuln_class": "auth-bypass",
+  "title": "2FA PayPal Bypass",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_authentication_bypass": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_aa2d5541117b": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/authentication-bypass-2fa-paypal-bypass.md\", \"outbound_url\": \"https://henryhoggard.co.uk/blog/Paypal-2FA-Bypass\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 740}"
+}

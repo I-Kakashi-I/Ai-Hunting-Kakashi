@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-airbnb-bug-bounty-turning-self-xss-into-good-xss-2",
+  "verdict": "CONFIRMED",
+  "target": "http://www.geekboy.ninja/blog/airbnb-bug-bounty-turning-self-xss-into-good-xss-2/",
+  "vuln_class": "xss",
+  "title": "AirBnb Bug Bounty: Turning Self-XSS into Good-XSS #2",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_c4fbfa0bf286": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-airbnb-bug-bounty-turning-self-xss-into-good-xss-2.md\", \"outbound_url\": \"http://www.geekboy.ninja/blog/airbnb-bug-bounty-turning-self-xss-into-good-xss-2/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 14201}"
+}

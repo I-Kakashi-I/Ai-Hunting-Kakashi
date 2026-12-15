@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-remote-code-execution-command-injection-in-yahoo-acquisition",
+  "verdict": "CONFIRMED",
+  "target": "http://samcurry.net/how-i-couldve-taken-over-the-production-server-of-a-yahoo-acquisition-through-command-injection/",
+  "vuln_class": "rce",
+  "title": "Command Injection in Yahoo Acquisition",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_e0b903b6c32b": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/remote-code-execution-command-injection-in-yahoo-acquisition.md\", \"outbound_url\": \"http://samcurry.net/how-i-couldve-taken-over-the-production-server-of-a-yahoo-acquisition-through-command-injection/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 9296}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-authentication-bypass-administrative-panel-access",
+  "verdict": "CONFIRMED",
+  "target": "http://c0rni3sm.blogspot.hk/2017/08/accidentally-typo-to-bypass.html?m=1",
+  "vuln_class": "auth-bypass",
+  "title": "Administrative Panel Access",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_authentication_bypass": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_f668beb732c7": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/authentication-bypass-administrative-panel-access.md\", \"outbound_url\": \"http://c0rni3sm.blogspot.hk/2017/08/accidentally-typo-to-bypass.html?m=1\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2998}"
+}

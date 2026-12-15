@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-stealing-access-token-bypassing-google-authentication-on-periscopes-administrati",
+  "verdict": "CONFIRMED",
+  "target": "https://whitton.io/articles/bypassing-google-authentication-on-periscopes-admin-panel/",
+  "vuln_class": "xss",
+  "title": "Bypassing Google Authentication on Periscope's Administration Panel",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_stealing_access_token": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_6eec3ff942ef": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/stealing-access-token-bypassing-google-authentication-on-periscopes-administrati.md\", \"outbound_url\": \"https://whitton.io/articles/bypassing-google-authentication-on-periscopes-admin-panel/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4037}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-subdomain-takeover-uber-wildcard-subdomain-takeover",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.securitybreached.org/2017/11/20/uber-wildcard-subdomain-takeover",
+  "vuln_class": "subdomain-takeover",
+  "title": "Uber wildcard subdomain takeover",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_subdomain_takeover": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_d958db481b44": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/subdomain-takeover-uber-wildcard-subdomain-takeover.md\", \"outbound_url\": \"https://blog.securitybreached.org/2017/11/20/uber-wildcard-subdomain-takeover\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2593}"
+}

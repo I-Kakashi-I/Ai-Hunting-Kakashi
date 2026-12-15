@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-local-file-inclusion-lfi-my-first-lfi",
+  "verdict": "CONFIRMED",
+  "target": "https://cyberzombie.in/my-first-lfi/",
+  "vuln_class": "lfi",
+  "title": "My first LFI",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_local_file_inclusion_lfi": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_75161b896683": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/local-file-inclusion-lfi-my-first-lfi.md\", \"outbound_url\": \"https://cyberzombie.in/my-first-lfi/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 10546}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-xss-in-yahoo-mail-again-worth-10000",
+  "verdict": "CONFIRMED",
+  "target": "https://klikki.fi/adv/yahoo2.html",
+  "vuln_class": "xss",
+  "title": "xss in Yahoo Mail Again, worth $10000",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_5cece706802e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-xss-in-yahoo-mail-again-worth-10000.md\", \"outbound_url\": \"https://klikki.fi/adv/yahoo2.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4877}"
+}

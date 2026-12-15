@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-how-we-invented-the-tesla-dom-xss",
+  "verdict": "CONFIRMED",
+  "target": "https://labs.detectify.com/2017/07/27/how-we-invented-the-tesla-dom-doom-xss/",
+  "vuln_class": "xss",
+  "title": "How we invented the Tesla DOM XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_c464d48782b1": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-how-we-invented-the-tesla-dom-xss.md\", \"outbound_url\": \"https://labs.detectify.com/2017/07/27/how-we-invented-the-tesla-dom-doom-xss/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4806}"
+}

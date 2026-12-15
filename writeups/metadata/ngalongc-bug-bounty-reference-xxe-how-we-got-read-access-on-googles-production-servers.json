@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-xxe-how-we-got-read-access-on-googles-production-servers",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.detectify.com/2014/04/11/how-we-got-read-access-on-googles-production-servers/",
+  "vuln_class": "xxe",
+  "title": "How we got read access on Google\u2019s production servers",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_xxe": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_3bd67859acb3": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/xxe-how-we-got-read-access-on-googles-production-servers.md\", \"outbound_url\": \"https://blog.detectify.com/2014/04/11/how-we-got-read-access-on-googles-production-servers/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4598}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-twitter-xss-by-stopping-redirection-and-javascript-sche",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.blackfan.ru/2017/09/devtwittercom-xss.html",
+  "vuln_class": "xss",
+  "title": "Twitter XSS by stopping redirection and javascript scheme",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_898306ecb8c4": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-twitter-xss-by-stopping-redirection-and-javascript-sche.md\", \"outbound_url\": \"http://blog.blackfan.ru/2017/09/devtwittercom-xss.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4080}"
+}

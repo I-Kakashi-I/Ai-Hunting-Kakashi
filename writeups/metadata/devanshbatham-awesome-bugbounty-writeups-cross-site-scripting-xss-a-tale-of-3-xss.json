@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-a-tale-of-3-xss",
+  "verdict": "CONFIRMED",
+  "target": "https://gauravnarwani.com/a-tale-of-3-xss/",
+  "vuln_class": "xss",
+  "title": "A Tale of 3 XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_517e50a11d6e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-a-tale-of-3-xss.md\", \"outbound_url\": \"https://gauravnarwani.com/a-tale-of-3-xss/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 10917}"
+}

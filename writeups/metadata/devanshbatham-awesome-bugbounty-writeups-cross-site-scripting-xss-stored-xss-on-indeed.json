@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-stored-xss-on-indeed",
+  "verdict": "CONFIRMED",
+  "target": "https://cyberzombie.in/stored-xss-on-indeed/",
+  "vuln_class": "xss",
+  "title": "Stored XSS on indeed",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_75161b896683": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-stored-xss-on-indeed.md\", \"outbound_url\": \"https://cyberzombie.in/stored-xss-on-indeed/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 10546}"
+}

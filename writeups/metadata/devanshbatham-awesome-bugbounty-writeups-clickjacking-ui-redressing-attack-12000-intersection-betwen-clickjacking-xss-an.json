@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-clickjacking-ui-redressing-attack-12000-intersection-betwen-clickjacking-xss-an",
+  "verdict": "CONFIRMED",
+  "target": "https://samcurry.net/the-12000-intersection-between-clickjacking-xss-and-denial-of-service/",
+  "vuln_class": "csrf",
+  "title": "12000 intersection betwen clickjacking XSS and denial of service",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_clickjacking_ui_redressing_attack": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_26768c6a7137": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/clickjacking-ui-redressing-attack-12000-intersection-betwen-clickjacking-xss-and.md\", \"outbound_url\": \"https://samcurry.net/the-12000-intersection-between-clickjacking-xss-and-denial-of-service/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 6926}"
+}

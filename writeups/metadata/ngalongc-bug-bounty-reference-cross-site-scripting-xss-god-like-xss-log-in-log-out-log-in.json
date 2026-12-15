@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-god-like-xss-log-in-log-out-log-in",
+  "verdict": "CONFIRMED",
+  "target": "https://whitton.io/articles/uber-turning-self-xss-into-good-xss/",
+  "vuln_class": "xss",
+  "title": "God-like XSS, Log-in, Log-out, Log-in",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_bd439f5879cb": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-god-like-xss-log-in-log-out-log-in.md\", \"outbound_url\": \"https://whitton.io/articles/uber-turning-self-xss-into-good-xss/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 8685}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-how-i-pwned-a-company-using-idor-and-blind-xss",
+  "verdict": "CONFIRMED",
+  "target": "https://www.ansariosama.com/2017/11/how-i-pwned-company-using-idor-blind-xss.html",
+  "vuln_class": "xss",
+  "title": "How I pwned a company using IDOR and Blind XSS",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_b8e0f3178e2f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-how-i-pwned-a-company-using-idor-and-blind-xss.md\", \"outbound_url\": \"https://www.ansariosama.com/2017/11/how-i-pwned-company-using-idor-blind-xss.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5114}"
+}

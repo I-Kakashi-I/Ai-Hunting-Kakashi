@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-searching-for-xss-found-ldap-injection",
+  "verdict": "CONFIRMED",
+  "target": "https://www.nc-lp.com/blog/searching-for-xss-found-ldap-injection",
+  "vuln_class": "xss",
+  "title": "Searching for XSS found ldap injection",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_8b008e6fab89": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-searching-for-xss-found-ldap-injection.md\", \"outbound_url\": \"https://www.nc-lp.com/blog/searching-for-xss-found-ldap-injection\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5136}"
+}

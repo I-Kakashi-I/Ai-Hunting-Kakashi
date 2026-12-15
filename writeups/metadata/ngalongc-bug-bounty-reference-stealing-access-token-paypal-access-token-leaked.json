@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-stealing-access-token-paypal-access-token-leaked",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.intothesymmetry.com/2016/11/all-your-paypal-tokens-belong-to-me.html?m=1",
+  "vuln_class": "rce",
+  "title": "Paypal Access Token Leaked",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_stealing_access_token": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_c5943c24302e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/stealing-access-token-paypal-access-token-leaked.md\", \"outbound_url\": \"http://blog.intothesymmetry.com/2016/11/all-your-paypal-tokens-belong-to-me.html?m=1\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 9818}"
+}

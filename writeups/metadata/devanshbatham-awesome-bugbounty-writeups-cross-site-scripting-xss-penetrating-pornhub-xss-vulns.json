@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-penetrating-pornhub-xss-vulns",
+  "verdict": "CONFIRMED",
+  "target": "https://www.jonbottarini.com/2017/03/16/penetrating-pornhub-xss-vulns-galore-plus-a-cool-shirt/",
+  "vuln_class": "xss",
+  "title": "Penetrating Pornhub XSS vulns",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_5a0437f884ac": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-penetrating-pornhub-xss-vulns.md\", \"outbound_url\": \"https://www.jonbottarini.com/2017/03/16/penetrating-pornhub-xss-vulns-galore-plus-a-cool-shirt/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4224}"
+}

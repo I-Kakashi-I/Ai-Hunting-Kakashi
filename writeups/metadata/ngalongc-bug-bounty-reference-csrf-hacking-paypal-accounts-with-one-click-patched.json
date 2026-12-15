@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-csrf-hacking-paypal-accounts-with-one-click-patched",
+  "verdict": "CONFIRMED",
+  "target": "http://yasserali.com/hacking-paypal-accounts-with-one-click/",
+  "vuln_class": "csrf",
+  "title": "Hacking PayPal Accounts with one click (Patched)",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_csrf": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_53e3408ad325": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/csrf-hacking-paypal-accounts-with-one-click-patched.md\", \"outbound_url\": \"http://yasserali.com/hacking-paypal-accounts-with-one-click/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 30907}"
+}

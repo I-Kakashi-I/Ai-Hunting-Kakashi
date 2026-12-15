@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-clickjacking-ui-redressing-attack-firefox-find-my-device-clickjacking",
+  "verdict": "CONFIRMED",
+  "target": "https://www.seekurity.com/blog/general/firefox-find-my-device-service-clickjacking/",
+  "vuln_class": "csrf",
+  "title": "Firefox find my device clickjacking",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_clickjacking_ui_redressing_attack": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_1d97a4733e4d": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/clickjacking-ui-redressing-attack-firefox-find-my-device-clickjacking.md\", \"outbound_url\": \"https://www.seekurity.com/blog/general/firefox-find-my-device-service-clickjacking/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 10945}"
+}

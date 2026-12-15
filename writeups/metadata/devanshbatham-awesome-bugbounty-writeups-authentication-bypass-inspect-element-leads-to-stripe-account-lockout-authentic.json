@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-authentication-bypass-inspect-element-leads-to-stripe-account-lockout-authentic",
+  "verdict": "CONFIRMED",
+  "target": "https://www.jonbottarini.com/2017/04/03/inspect-element-leads-to-stripe-account-lockout-authentication-bypass/",
+  "vuln_class": "auth-bypass",
+  "title": "Inspect element leads to stripe account lockout authentication Bypass",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_authentication_bypass": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_11714a9c6354": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/authentication-bypass-inspect-element-leads-to-stripe-account-lockout-authentica.md\", \"outbound_url\": \"https://www.jonbottarini.com/2017/04/03/inspect-element-leads-to-stripe-account-lockout-authentication-bypass/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2385}"
+}

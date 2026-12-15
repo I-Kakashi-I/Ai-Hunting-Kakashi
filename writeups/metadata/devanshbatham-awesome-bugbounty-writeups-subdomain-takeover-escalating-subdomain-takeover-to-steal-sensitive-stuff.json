@@ -1,0 +1,16 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-subdomain-takeover-escalating-subdomain-takeover-to-steal-sensitive-stuff",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.takemyhand.xyz/2019/05/escalating-subdomain-takeovers-to-steal.html",
+  "vuln_class": "subdomain-takeover",
+  "title": "Escalating subdomain takeover to steal sensitive stuff",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_open-redirect-chain": true,
+    "cat_subdomain_takeover": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_8b45f3b9f2b8": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/subdomain-takeover-escalating-subdomain-takeover-to-steal-sensitive-stuff.md\", \"outbound_url\": \"https://blog.takemyhand.xyz/2019/05/escalating-subdomain-takeovers-to-steal.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4271}"
+}

@@ -1,0 +1,19 @@
+{
+  "finding_id": "authz-bypass-crm-privilege-escalation-owner-deletion",
+  "target": "CRM web application (target redacted)",
+  "vuln_class": "broken-access-control",
+  "title": "Two HIGH vulnerabilities based on broken access control in one CRM: Privilege Escalation via parameter tampering + Owner deletion via HTTP Request Manipulation with IDOR",
+  "severity": "high",
+  "confidence": 0.85,
+  "verdict": "CONFIRMED",
+  "priority": "P2",
+  "evidence": "{\"sidecar\": \"writeups/raw/authz-bypass-crm-privilege-escalation-owner-deletion.md\", \"outbound_url\": \"https://medium.com/@Da_Website_Molesta/two-high-vulnerabilities-based-on-broken-access-control-in-one-crm-privilege-escalation-via-b332e45be811\", \"date_ingested\": \"2026-12-01\", \"body_chars\": 1528}",
+  "signals": {
+    "cat_broken-access-control": true,
+    "src_medium": true,
+    "privilege_escalation": true,
+    "idor": true
+  },
+  "reason": "Two HIGH broken-access-control flaws with demonstrated server-side state change: unauthorized Owner creation and Owner deletion.",
+  "reviewer": "daily-writeups-update"
+}

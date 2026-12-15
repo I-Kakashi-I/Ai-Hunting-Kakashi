@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-remote-code-execution-jdwp-remote-code-execution-in-paypal",
+  "verdict": "CONFIRMED",
+  "target": "https://www.vulnerability-lab.com/get_content.php?id=1474",
+  "vuln_class": "rce",
+  "title": "JDWP Remote Code Execution in PayPal",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_7752ee8f3c34": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/remote-code-execution-jdwp-remote-code-execution-in-paypal.md\", \"outbound_url\": \"https://www.vulnerability-lab.com/get_content.php?id=1474\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 8743}"
+}

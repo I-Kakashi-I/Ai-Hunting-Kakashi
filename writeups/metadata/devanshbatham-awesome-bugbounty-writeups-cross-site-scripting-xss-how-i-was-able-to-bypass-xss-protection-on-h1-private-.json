@@ -1,0 +1,16 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-how-i-was-able-to-bypass-xss-protection-on-h1-private-",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.securitybreached.org/2018/02/02/how-i-was-able-to-bypass-xss-protection-on-hackerones-private-program/",
+  "vuln_class": "xss",
+  "title": "How I was able to bypass XSS protection on h1 private program",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_upload-svg-xss": true,
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_7dcfb0ec8483": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-how-i-was-able-to-bypass-xss-protection-on-h1-private-p.md\", \"outbound_url\": \"https://blog.securitybreached.org/2018/02/02/how-i-was-able-to-bypass-xss-protection-on-hackerones-private-program/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 1371}"
+}

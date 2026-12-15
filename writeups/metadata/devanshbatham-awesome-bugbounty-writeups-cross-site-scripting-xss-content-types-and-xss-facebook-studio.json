@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-content-types-and-xss-facebook-studio",
+  "verdict": "CONFIRMED",
+  "target": "https://whitton.io/articles/content-types-and-xss-facebook-studio/",
+  "vuln_class": "xss",
+  "title": "Content types and XSS Facebook Studio",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_a36829caee76": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-content-types-and-xss-facebook-studio.md\", \"outbound_url\": \"https://whitton.io/articles/content-types-and-xss-facebook-studio/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 2369}"
+}

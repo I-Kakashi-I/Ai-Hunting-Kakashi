@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-direct-object-reference-idor-change-the-description-of-a-video-without-publish-a",
+  "verdict": "CONFIRMED",
+  "target": "http://philippeharewood.com/change-the-description-of-a-video-without-publish_actions-permission/",
+  "vuln_class": "idor",
+  "title": "Change the description of a video without publish_actions permission in Facebook",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_direct_object_reference_idor": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_754a5e783388": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/direct-object-reference-idor-change-the-description-of-a-video-without-publish-a.md\", \"outbound_url\": \"http://philippeharewood.com/change-the-description-of-a-video-without-publish_actions-permission/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 840}"
+}

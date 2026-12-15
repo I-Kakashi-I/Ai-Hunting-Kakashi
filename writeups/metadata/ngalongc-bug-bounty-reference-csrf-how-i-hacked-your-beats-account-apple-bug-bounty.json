@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-csrf-how-i-hacked-your-beats-account-apple-bug-bounty",
+  "verdict": "CONFIRMED",
+  "target": "https://aadityapurani.com/2016/07/20/how-i-hacked-your-beats-account-apple-bug-bounty/",
+  "vuln_class": "csrf",
+  "title": "How i Hacked your Beats account ? Apple Bug Bounty",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_csrf": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_299819d659df": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/csrf-how-i-hacked-your-beats-account-apple-bug-bounty.md\", \"outbound_url\": \"https://aadityapurani.com/2016/07/20/how-i-hacked-your-beats-account-apple-bug-bounty/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 10696}"
+}

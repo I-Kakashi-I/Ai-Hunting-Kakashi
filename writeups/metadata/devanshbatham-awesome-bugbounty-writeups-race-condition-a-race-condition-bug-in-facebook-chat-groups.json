@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-race-condition-a-race-condition-bug-in-facebook-chat-groups",
+  "verdict": "CONFIRMED",
+  "target": "https://www.seekurity.com/blog/general/the-fuzz-the-bug-the-action-a-race-condition-bug-in-facebook-chat-groups-leads-to-spy-on-conversations/",
+  "vuln_class": "race-condition",
+  "title": "A Race condition bug in Facebook chat groups",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_race_condition": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_ae18178903ac": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/race-condition-a-race-condition-bug-in-facebook-chat-groups.md\", \"outbound_url\": \"https://www.seekurity.com/blog/general/the-fuzz-the-bug-the-action-a-race-condition-bug-in-facebook-chat-groups-leads-to-spy-on-conversations/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 7981}"
+}

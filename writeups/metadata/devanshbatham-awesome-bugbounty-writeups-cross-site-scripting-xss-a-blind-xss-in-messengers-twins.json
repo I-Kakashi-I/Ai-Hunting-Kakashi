@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-a-blind-xss-in-messengers-twins",
+  "verdict": "CONFIRMED",
+  "target": "http://omespino.com/write-up-telegram-bug-bounty-whatsapp-n-a-blind-xss-stored-ios-in-messengers-twins-who-really-care-about-your-security/",
+  "vuln_class": "xss",
+  "title": "A blind XSS in messengers twins",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_e8d525f826a4": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-a-blind-xss-in-messengers-twins.md\", \"outbound_url\": \"http://omespino.com/write-up-telegram-bug-bounty-whatsapp-n-a-blind-xss-stored-ios-in-messengers-twins-who-really-care-about-your-security/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4337}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-google-xss-subdomain-clickjacking",
+  "verdict": "CONFIRMED",
+  "target": "http://sasi2103.blogspot.sg/2016/09/combination-of-techniques-lead-to-dom.html",
+  "vuln_class": "xss",
+  "title": "Google XSS subdomain Clickjacking",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_ee0419da735e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-google-xss-subdomain-clickjacking.md\", \"outbound_url\": \"http://sasi2103.blogspot.sg/2016/09/combination-of-techniques-lead-to-dom.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3073}"
+}

@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-business-logic-flaw-uber-eat-for-free",
+  "verdict": "CONFIRMED",
+  "target": "https://t.co/MCOM7j2dWX",
+  "vuln_class": "business-logic",
+  "title": "Uber Eat for Free",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_business_logic_flaw": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_164a54fcf3c6": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/business-logic-flaw-uber-eat-for-free.md\", \"outbound_url\": \"https://t.co/MCOM7j2dWX\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 1657}"
+}

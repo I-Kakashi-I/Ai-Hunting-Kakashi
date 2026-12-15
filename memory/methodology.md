@@ -55,4 +55,4 @@ The operating methodology for hunts. Conservative, evidence-first, learning-driv
 - Rate-limit everything; respect the target.
 - Every FP is a lesson, not a failure.
 
-> Last pipeline run: 2026-10-01 (update_steps learn)
+> Last pipeline run: 2026-12-15 (update_steps learn)

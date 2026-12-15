@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-request-forgery-csrf-an-inconsistent-csrf",
+  "verdict": "CONFIRMED",
+  "target": "https://smaranchand.com.np/2019/10/an-inconsistent-csrf/",
+  "vuln_class": "csrf",
+  "title": "An inconsistent CSRF",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_request_forgery_csrf": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_c09fbbe90af8": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-request-forgery-csrf-an-inconsistent-csrf.md\", \"outbound_url\": \"https://smaranchand.com.np/2019/10/an-inconsistent-csrf/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3053}"
+}

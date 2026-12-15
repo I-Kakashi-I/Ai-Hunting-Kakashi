@@ -1,0 +1,229 @@
+{
+  "nodes": [
+    {
+      "id": "target:test.example.com",
+      "kind": "target",
+      "key": "test.example.com"
+    },
+    {
+      "id": "vuln_class:idor",
+      "kind": "vuln_class",
+      "key": "idor",
+      "severity": "high"
+    },
+    {
+      "id": "signal:object_reference_guessable",
+      "kind": "signal",
+      "key": "object_reference_guessable"
+    },
+    {
+      "id": "signal:no_authorization_check",
+      "kind": "signal",
+      "key": "no_authorization_check"
+    },
+    {
+      "id": "vuln_class:jwt",
+      "kind": "vuln_class",
+      "key": "jwt",
+      "severity": "critical"
+    },
+    {
+      "id": "signal:auth_bypass",
+      "kind": "signal",
+      "key": "auth_bypass"
+    },
+    {
+      "id": "signal:jwt_alg_none",
+      "kind": "signal",
+      "key": "jwt_alg_none"
+    },
+    {
+      "id": "signal:privilege_escalation",
+      "kind": "signal",
+      "key": "privilege_escalation"
+    },
+    {
+      "id": "vuln_class:ssrf",
+      "kind": "vuln_class",
+      "key": "ssrf",
+      "severity": "high"
+    },
+    {
+      "id": "signal:ssrf_metadata",
+      "kind": "signal",
+      "key": "ssrf_metadata"
+    },
+    {
+      "id": "signal:verbose_error",
+      "kind": "signal",
+      "key": "verbose_error"
+    },
+    {
+      "id": "vuln_class:xss",
+      "kind": "vuln_class",
+      "key": "xss",
+      "severity": "high"
+    },
+    {
+      "id": "signal:reflection",
+      "kind": "signal",
+      "key": "reflection"
+    },
+    {
+      "id": "signal:no_output_encoding",
+      "kind": "signal",
+      "key": "no_output_encoding"
+    },
+    {
+      "id": "signal:cross_tenant_access",
+      "kind": "signal",
+      "key": "cross_tenant_access"
+    },
+    {
+      "id": "target:juice-shop.local",
+      "kind": "target",
+      "key": "juice-shop.local"
+    },
+    {
+      "id": "vuln_class:sqli",
+      "kind": "vuln_class",
+      "key": "sqli",
+      "severity": "medium"
+    },
+    {
+      "id": "signal:sql_injection",
+      "kind": "signal",
+      "key": "sql_injection"
+    },
+    {
+      "id": "signal:pii_exposure",
+      "kind": "signal",
+      "key": "pii_exposure"
+    }
+  ],
+  "edges": [
+    {
+      "from": "target:test.example.com",
+      "to": "vuln_class:idor",
+      "kind": "finding",
+      "finding_id": "f-sample-idor-export",
+      "title": "IDOR on invoice export endpoint"
+    },
+    {
+      "from": "vuln_class:idor",
+      "to": "signal:object_reference_guessable",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:idor",
+      "to": "signal:no_authorization_check",
+      "kind": "signal"
+    },
+    {
+      "from": "target:test.example.com",
+      "to": "vuln_class:jwt",
+      "kind": "finding",
+      "finding_id": "f-sample-jwt-alg",
+      "title": "JWT algorithm confusion via public key as HMAC secret"
+    },
+    {
+      "from": "vuln_class:jwt",
+      "to": "signal:auth_bypass",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:jwt",
+      "to": "signal:jwt_alg_none",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:jwt",
+      "to": "signal:privilege_escalation",
+      "kind": "signal"
+    },
+    {
+      "from": "target:test.example.com",
+      "to": "vuln_class:ssrf",
+      "kind": "finding",
+      "finding_id": "f-sample-ssrf-pdf",
+      "title": "SSRF via PDF generator URL parameter"
+    },
+    {
+      "from": "vuln_class:ssrf",
+      "to": "signal:ssrf_metadata",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:ssrf",
+      "to": "signal:no_authorization_check",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:ssrf",
+      "to": "signal:verbose_error",
+      "kind": "signal"
+    },
+    {
+      "from": "target:test.example.com",
+      "to": "vuln_class:xss",
+      "kind": "finding",
+      "finding_id": "f-sample-xss-markdown",
+      "title": "Stored XSS through markdown preview rendered in admin context"
+    },
+    {
+      "from": "vuln_class:xss",
+      "to": "signal:reflection",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:xss",
+      "to": "signal:no_output_encoding",
+      "kind": "signal"
+    },
+    {
+      "from": "target:test.example.com",
+      "to": "vuln_class:idor",
+      "kind": "finding",
+      "finding_id": "f-b54f4dec0585",
+      "title": "idor @ /api/users/:id"
+    },
+    {
+      "from": "vuln_class:idor",
+      "to": "signal:cross_tenant_access",
+      "kind": "signal"
+    },
+    {
+      "from": "target:juice-shop.local",
+      "to": "vuln_class:sqli",
+      "kind": "finding",
+      "finding_id": "f-d17402014684",
+      "title": "sqli @ /rest/user/login"
+    },
+    {
+      "from": "vuln_class:sqli",
+      "to": "signal:sql_injection",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:sqli",
+      "to": "signal:auth_bypass",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:sqli",
+      "to": "signal:pii_exposure",
+      "kind": "signal"
+    },
+    {
+      "from": "vuln_class:sqli",
+      "to": "signal:privilege_escalation",
+      "kind": "signal"
+    }
+  ],
+  "stats": {
+    "targets": 2,
+    "vuln_classes": 5,
+    "signals": 12,
+    "lessons": 0
+  }
+}

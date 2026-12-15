@@ -1,0 +1,16 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-stealing-access-token-steal-fb-access-token",
+  "verdict": "CONFIRMED",
+  "target": "http://blog.intothesymmetry.com/2014/04/oauth-2-how-i-have-hacked-facebook.html",
+  "vuln_class": "rce",
+  "title": "Steal FB Access Token",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_oauth-redirect-manipulation": true,
+    "cat_stealing_access_token": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_276967a804f3": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/stealing-access-token-steal-fb-access-token.md\", \"outbound_url\": \"http://blog.intothesymmetry.com/2014/04/oauth-2-how-i-have-hacked-facebook.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 7752}"
+}

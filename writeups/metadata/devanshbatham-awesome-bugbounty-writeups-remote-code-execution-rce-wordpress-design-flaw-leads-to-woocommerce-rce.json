@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-remote-code-execution-rce-wordpress-design-flaw-leads-to-woocommerce-rce",
+  "verdict": "CONFIRMED",
+  "target": "https://blog.ripstech.com/2018/wordpress-design-flaw-leads-to-woocommerce-rce/",
+  "vuln_class": "rce",
+  "title": "Wordpress design flaw leads to woocommerce RCE",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution_rce": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_739c599c9491": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/remote-code-execution-rce-wordpress-design-flaw-leads-to-woocommerce-rce.md\", \"outbound_url\": \"https://blog.ripstech.com/2018/wordpress-design-flaw-leads-to-woocommerce-rce/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 1956}"
+}

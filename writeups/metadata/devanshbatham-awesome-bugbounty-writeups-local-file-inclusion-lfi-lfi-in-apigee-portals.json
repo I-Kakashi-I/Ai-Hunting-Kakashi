@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-local-file-inclusion-lfi-lfi-in-apigee-portals",
+  "verdict": "CONFIRMED",
+  "target": "https://offensi.com/2019/01/31/lfi-in-apigee-portals/",
+  "vuln_class": "lfi",
+  "title": "LFI in apigee portals",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_local_file_inclusion_lfi": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_bfd756425420": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/local-file-inclusion-lfi-lfi-in-apigee-portals.md\", \"outbound_url\": \"https://offensi.com/2019/01/31/lfi-in-apigee-portals/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4680}"
+}

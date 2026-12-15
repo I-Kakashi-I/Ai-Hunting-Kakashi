@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-turning-self-xss-into-good-xss-v2",
+  "verdict": "CONFIRMED",
+  "target": "https://httpsonly.blogspot.com/2016/08/turning-self-xss-into-good-xss-v2.html",
+  "vuln_class": "xss",
+  "title": "Turning self XSS into good XSS v2",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_535fb13005f6": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-turning-self-xss-into-good-xss-v2.md\", \"outbound_url\": \"https://httpsonly.blogspot.com/2016/08/turning-self-xss-into-good-xss-v2.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4453}"
+}

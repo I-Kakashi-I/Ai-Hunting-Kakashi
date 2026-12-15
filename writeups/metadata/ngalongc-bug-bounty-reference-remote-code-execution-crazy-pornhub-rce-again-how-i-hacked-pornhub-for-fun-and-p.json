@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-remote-code-execution-crazy-pornhub-rce-again-how-i-hacked-pornhub-for-fun-and-p",
+  "verdict": "CONFIRMED",
+  "target": "https://5haked.blogspot.sg/",
+  "vuln_class": "rce",
+  "title": "Crazy! PornHub RCE AGAIN!!! How I hacked Pornhub for fun and profit - 10,000$",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_remote_code_execution": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_5b42ce5e5d6e": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/remote-code-execution-crazy-pornhub-rce-again-how-i-hacked-pornhub-for-fun-and-p.md\", \"outbound_url\": \"https://5haked.blogspot.sg/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 395}"
+}

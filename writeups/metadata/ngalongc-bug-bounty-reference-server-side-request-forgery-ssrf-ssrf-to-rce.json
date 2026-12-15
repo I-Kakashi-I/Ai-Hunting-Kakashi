@@ -1,0 +1,17 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-server-side-request-forgery-ssrf-ssrf-to-rce",
+  "verdict": "CONFIRMED",
+  "target": "http://www.kernelpicnic.net/2017/05/29/Pivoting-from-blind-SSRF-to-RCE-with-Hashicorp-Consul.html",
+  "vuln_class": "ssrf",
+  "title": "SSRF to RCE",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_ssrf-metadata": true,
+    "tech_ssrf-gopher": true,
+    "cat_server_side_request_forgery_ssrf": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_7b0b0a2f3d06": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/server-side-request-forgery-ssrf-ssrf-to-rce.md\", \"outbound_url\": \"http://www.kernelpicnic.net/2017/05/29/Pivoting-from-blind-SSRF-to-RCE-with-Hashicorp-Consul.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 13100}"
+}

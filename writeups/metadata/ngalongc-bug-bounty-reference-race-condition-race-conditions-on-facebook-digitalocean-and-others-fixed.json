@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-race-condition-race-conditions-on-facebook-digitalocean-and-others-fixed",
+  "verdict": "CONFIRMED",
+  "target": "http://josipfranjkovic.blogspot.hk/2015/04/race-conditions-on-facebook.html",
+  "vuln_class": "race-condition",
+  "title": "Race conditions on Facebook, DigitalOcean and others (fixed)",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_race_condition": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_382bca13e97f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/race-condition-race-conditions-on-facebook-digitalocean-and-others-fixed.md\", \"outbound_url\": \"http://josipfranjkovic.blogspot.hk/2015/04/race-conditions-on-facebook.html\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5926}"
+}

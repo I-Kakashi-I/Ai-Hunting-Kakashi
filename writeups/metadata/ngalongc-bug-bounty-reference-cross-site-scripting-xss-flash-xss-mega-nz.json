@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-cross-site-scripting-xss-flash-xss-mega-nz",
+  "verdict": "CONFIRMED",
+  "target": "https://labs.detectify.com/2013/02/14/how-i-got-the-bug-bounty-for-mega-co-nz-xss/",
+  "vuln_class": "xss",
+  "title": "Flash XSS mega nz",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_a0ad24e6bd2f": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/cross-site-scripting-xss-flash-xss-mega-nz.md\", \"outbound_url\": \"https://labs.detectify.com/2013/02/14/how-i-got-the-bug-bounty-for-mega-co-nz-xss/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 4884}"
+}

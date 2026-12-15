@@ -1,0 +1,16 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-buffer-overflow-writeups-github-repository-on-buffer-overflow-attack",
+  "verdict": "CONFIRMED",
+  "target": "https://github.com/npapernot/buffer-overflow-attack",
+  "vuln_class": "rce",
+  "title": "Github Repository on Buffer Overflow Attack",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "tech_sstii": true,
+    "cat_buffer_overflow_writeups": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_4705aa7a3753": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/buffer-overflow-writeups-github-repository-on-buffer-overflow-attack.md\", \"outbound_url\": \"https://github.com/npapernot/buffer-overflow-attack\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 8632}"
+}

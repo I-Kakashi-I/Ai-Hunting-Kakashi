@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-clickjacking-ui-redressing-attack-facebook-clickjacking-how-we-put-a-new-dress-",
+  "verdict": "CONFIRMED",
+  "target": "https://www.seekurity.com/blog/write-ups/facebook-clickjacking-how-we-put-a-new-dress-on-facebook-ui/",
+  "vuln_class": "csrf",
+  "title": "Facebook Clickjacking : how we put a new dress on facebook UI",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_clickjacking_ui_redressing_attack": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_523cd38fd59b": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/clickjacking-ui-redressing-attack-facebook-clickjacking-how-we-put-a-new-dress-o.md\", \"outbound_url\": \"https://www.seekurity.com/blog/write-ups/facebook-clickjacking-how-we-put-a-new-dress-on-facebook-ui/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 5699}"
+}

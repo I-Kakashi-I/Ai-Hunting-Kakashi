@@ -1,0 +1,15 @@
+{
+  "finding_id": "devanshbatham-awesome-bugbounty-writeups-cross-site-scripting-xss-1000-usd-in-5mins-stored-xss-in-outlook",
+  "verdict": "CONFIRMED",
+  "target": "https://omespino.com/write-up-1000-usd-in-5-minutes-xss-stored-in-outlook-com-ios-browsers/",
+  "vuln_class": "xss",
+  "title": "1000 USD in 5mins Stored XSS in Outlook",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_cross_site_scripting_xss": true,
+    "src_devanshbatham-awesome-bugbounty-writeups": true,
+    "body_hash_fc71af5c0dfc": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/devanshbatham-awesome-bugbounty-writeups/cross-site-scripting-xss-1000-usd-in-5mins-stored-xss-in-outlook.md\", \"outbound_url\": \"https://omespino.com/write-up-1000-usd-in-5-minutes-xss-stored-in-outlook-com-ios-browsers/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3220}"
+}

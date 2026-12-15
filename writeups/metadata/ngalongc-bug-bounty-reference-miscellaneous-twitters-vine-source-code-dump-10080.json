@@ -1,0 +1,15 @@
+{
+  "finding_id": "ngalongc-bug-bounty-reference-miscellaneous-twitters-vine-source-code-dump-10080",
+  "verdict": "CONFIRMED",
+  "target": "https://avicoder.me/2016/07/22/Twitter-Vine-Source-code-dump/",
+  "vuln_class": "rce",
+  "title": "Twitter's Vine Source code dump - $10080",
+  "severity": "info",
+  "confidence": 0.7,
+  "signals": {
+    "cat_miscellaneous": true,
+    "src_ngalongc-bug-bounty-reference": true,
+    "body_hash_b92b523c08df": true
+  },
+  "evidence": "{\"sidecar\": \"writeups/raw/ngalongc-bug-bounty-reference/miscellaneous-twitters-vine-source-code-dump-10080.md\", \"outbound_url\": \"https://avicoder.me/2016/07/22/Twitter-Vine-Source-code-dump/\", \"date_ingested\": \"2026-11-05\", \"body_chars\": 3894}"
+}

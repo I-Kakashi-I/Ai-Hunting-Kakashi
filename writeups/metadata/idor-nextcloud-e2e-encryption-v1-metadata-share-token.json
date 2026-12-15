@@ -1,0 +1,20 @@
+{
+  "confidence": 0.8,
+  "evidence": "{\"body_chars\": 726, \"date_ingested\": \"2026-12-06\", \"outbound_url\": \"https://hackerone.com/reports/4084889\", \"sidecar\": \"writeups/raw/idor-nextcloud-e2e-encryption-v1-metadata-share-token.md\"}",
+  "finding_id": "idor-nextcloud-e2e-encryption-v1-metadata-share-token",
+  "priority": "P3",
+  "reason": "Disclosed HackerOne report by jakubk, severity Low (3.5): the v1 E2EE metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks and exposing sensitive encryption metadata.",
+  "reviewer": "daily-writeups-update",
+  "severity": "low",
+  "signals": {
+    "cat_idor": true,
+    "e2e-encryption": true,
+    "idor": true,
+    "nextcloud": true,
+    "src_hackerone-hacktivity": true
+  },
+  "target": "Nextcloud (end_to_end_encryption app)",
+  "title": "end_to_end_encryption: v1 metadata read accepts a share token for any file ID the owner owns",
+  "verdict": "CONFIRMED",
+  "vuln_class": "idor"
+}
