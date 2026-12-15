@@ -33,9 +33,10 @@ Pipe-delimited, ~3-5 lines per meaningful action:
 | 2026-10-01T14:44-14:50Z | session | pentest-ground.com:81 | surface discovery | root/app | 5 agents dispatched; endpoints: /console (werkzeug debugger, SECRET leak, PIN-gated), /create (reference=SSRF), /search (query), /dashboard→/login, /top_secret; /app/app.py source obtained via traceback leak | testing/pentest-ground.com/pentest-ground.com/notes/findings.md |
 | 2026-10-01T14:46-14:55Z | session | pentest-ground.com:81 | exploit+validate | search/login/post/create/dashboard | RCE via eval(query) PROVEN (file write+readback); SQLi x3 (post/<id> readable UNION, search error-based, create); SECRET_KEY "your secret key" → session forgery → admin dashboard (id=2); hardcoded basic auth bonnie:Bonni3 → /top_secret; 2nd-order SQLi→stored XSS via email (textarea breakout); login parameterized (no bypass); artifacts cleaned up | testing/pentest-ground.com/pentest-ground.com/evidence/ (pending), responses/*.html |
 | 2026-10-01T14:55Z | session | pentest-ground.com:81 | learning ingest | findings | engine after_finding called for RCE/SQLi/session-forgery/XSS/creds; notes+ledger updated; target restored (admin email, /static files removed) | — |
+| 2026-12-15 | amendment | — | merge BugBountyRunner knowledge + consolidate/fix | framework | 1576 writeups + 83 targets imported; 9 skills registered + wired to agents; resolver/scorer/foundation fixed; contradictions resolved; core docs -20.4%; 95 tests pass; see Decisions #1 | docs/superpowers/plans/2026-12-15-merge-knowledge-and-consolidate.md |
 
 - Bootstrap by runtime_preflight. No production targets yet.
-- Decision: 20 skill playbooks; registry is canonical; memory files derived
+- Decision: 31 skill playbooks (was 20); registry is canonical; memory files derived
   where marked AUTO-GENERATED.
 
 ## Hypotheses
@@ -48,7 +49,7 @@ Pipe-delimited, ~3-5 lines per meaningful action:
 
 | # | Decision | Rationale | Date |
 |---|----------|-----------|------|
-| _(none)_ | | | |
+| 1 | AMENDMENT (owner-authorized): imported BugBountyRunner reports+knowledge (1576 writeups, 83 memory/targets, idea-packs/vector-bank/lessons) into this repo; registered 9 new skill playbooks (xxe, cors, http-smuggling, llm-ai, rce-route, windows-command-injection, aspnet, aspnet-viewstate, cache-poison, auth-flows); fixed resolver (stopword+alias+tech routes), scorer (impact amplifiers now weighted), foundation route; resolved stop-vs-chain + confidence contradictions; consolidated core docs -20.4% with lazy per-task skill loading | make the rig more powerful without raising per-agent token cost; per-request by repo owner; scope table + FP DB preserved; Runner tooling (VPS/proxy) left out | 2026-12-15 |
 
 ## Out-of-scope observations
 
