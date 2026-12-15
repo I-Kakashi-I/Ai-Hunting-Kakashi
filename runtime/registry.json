@@ -534,6 +534,39 @@
         "xml",
         "filesystem"
       ]
+    },
+    "master-bugbounty-rules": {
+      "name": "master-bugbounty-rules",
+      "file": "skills/master-bugbounty-rules.md",
+      "phase": "foundation",
+      "severity": "info",
+      "aliases": [
+        "master-rules",
+        "foundation",
+        "master-bugbounty-rules"
+      ],
+      "tags": [
+        "foundation",
+        "rules",
+        "boot"
+      ]
+    },
+    "learning-engine-integration": {
+      "name": "learning-engine-integration",
+      "file": "skills/learning-engine-integration.md",
+      "phase": "foundation",
+      "severity": "info",
+      "aliases": [
+        "learning-engine",
+        "learning-hooks",
+        "learning-engine-integration"
+      ],
+      "tags": [
+        "foundation",
+        "learning",
+        "hooks",
+        "boot"
+      ]
     }
   },
   "aliases": {
@@ -681,7 +714,13 @@
     "xxe": "xxe",
     "xml-external-entity": "xxe",
     "blind-xxe": "xxe",
-    "oob-xxe": "xxe"
+    "oob-xxe": "xxe",
+    "master-rules": "master-bugbounty-rules",
+    "foundation": "master-bugbounty-rules",
+    "master-bugbounty-rules": "master-bugbounty-rules",
+    "learning-engine": "learning-engine-integration",
+    "learning-hooks": "learning-engine-integration",
+    "learning-engine-integration": "learning-engine-integration"
   },
   "routes": {
     "start": [
@@ -796,8 +835,10 @@
       "http-smuggling",
       "idor",
       "jwt",
+      "learning-engine-integration",
       "lfi",
       "llm-ai",
+      "master-bugbounty-rules",
       "oauth",
       "open-redirect",
       "race-condition",
@@ -835,6 +876,10 @@
       "ssti",
       "file-upload",
       "sqli"
+    ],
+    "foundation": [
+      "master-bugbounty-rules",
+      "learning-engine-integration"
     ]
   },
   "agents": {

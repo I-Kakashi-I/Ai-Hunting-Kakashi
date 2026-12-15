@@ -94,7 +94,7 @@ class TestResolveWithOptions(unittest.TestCase):
         cls.registry = sr._load_registry()
 
     def test_foundation_skills_always_included(self):
-        foundation = self.registry["routes"]["start"]
+        foundation = self.registry["routes"]["foundation"]
         for scenario in ("web", "api", "auth", "upload"):
             sids = sr.resolve_with_options(self.registry, scenario, with_foundation=True)
             self.assertTrue(set(foundation).issubset(set(sids)),
@@ -163,7 +163,7 @@ class TestResolveCli(unittest.TestCase):
             code = sr_main(["resolve", "web", "--with-foundation", "--paths-only"])
         self.assertEqual(code, 0)
         lines = buf.getvalue().splitlines()
-        foundation = sr._load_registry()["routes"]["start"]
+        foundation = sr._load_registry()["routes"]["foundation"]
         for sid in foundation:
             self.assertTrue(any(Path(l).name == f"{sid}.md" for l in lines))
 
@@ -226,6 +226,12 @@ class TestResolverQuality(unittest.TestCase):
     def test_tech_token_pulls_tech_route(self):
         sids = sr.resolve(self.registry, "spring boot actuator exposed")
         self.assertTrue(any(s in sids for s in ("rce", "ssrf")), sids)
+
+    def test_foundation_prepended_and_survives_phase_filter(self):
+        sids = sr.resolve_with_options(self.registry, "idor", mode="test",
+                                       with_foundation=True)
+        self.assertEqual(sids[:2],
+                         ["master-bugbounty-rules", "learning-engine-integration"])
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 id: master-bugbounty-rules
 name: master-bugbounty-rules
 description: strict professional bug bounty mindset — authorized scope, real-world impact, safe proof, reportability, clean triage
-phase: recon
+phase: foundation
 severity: info
 aliases: [master-rules, foundation, master-bugbounty-rules]
 tags: [foundation, rules, boot]

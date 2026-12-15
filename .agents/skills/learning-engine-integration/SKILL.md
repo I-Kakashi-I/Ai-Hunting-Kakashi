@@ -2,7 +2,7 @@
 id: learning-engine-integration
 name: learning-engine-integration
 description: load and use the persistent learning engine for adaptive hunting, signal scoring, memory retrieval, and triage feedback ingestion across hunts
-phase: recon
+phase: foundation
 severity: info
 aliases: [learning-engine, learning-hooks, learning-engine-integration]
 tags: [foundation, learning, hooks, boot]

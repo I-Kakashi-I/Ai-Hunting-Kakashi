@@ -189,7 +189,9 @@ def resolve_with_options(
         wanted = "recon" if mode == "recon" else "exploit"
         sids = [sid for sid in sids if skills.get(sid, {}).get("phase") == wanted]
     if with_foundation:
-        foundation = list(registry.get("routes", {}).get("start", []))
+        # foundation skills (master rules + learning hooks) are prepended AFTER
+        # the phase filter, so they are always present regardless of mode.
+        foundation = list(registry.get("routes", {}).get("foundation", []))
         sids = foundation + [sid for sid in sids if sid not in foundation]
     return sids
 
