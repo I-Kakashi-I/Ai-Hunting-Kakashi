@@ -1,7 +1,7 @@
 ---
 id: hunter
 name: Hunter Agent
-skills: [api-testing, graphql, xss, sqli, ssrf, idor, auth-bypass, jwt, oauth, csrf, lfi, ssti, open-redirect, race-condition, business-logic, file-upload]
+skills: [api-testing, graphql, xss, sqli, ssrf, idor, auth-bypass, jwt, oauth, csrf, lfi, ssti, open-redirect, race-condition, business-logic, file-upload, xxe, cors, http-smuggling, llm-ai, cache-poison, aspnet, aspnet-viewstate, windows-command-injection, auth-flows]
 ---
 
 # Hunter Agent

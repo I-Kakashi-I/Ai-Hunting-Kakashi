@@ -1,7 +1,7 @@
 # understand-agent — briefing
 
 Registered agent in `runtime/registry.json` (skills: auth-bypass, jwt, oauth,
-business-logic). Spawned at hunt_start by the orchestrator. Fire-and-forget.
+business-logic, auth-flows). Spawned at hunt_start by the orchestrator. Fire-and-forget.
 **AUTH-FIRST. NO TESTING — ever.**
 
 ## Mission

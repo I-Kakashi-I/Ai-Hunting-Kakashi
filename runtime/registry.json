@@ -928,7 +928,8 @@
         "auth-bypass",
         "jwt",
         "oauth",
-        "business-logic"
+        "business-logic",
+        "auth-flows"
       ]
     }
   },
