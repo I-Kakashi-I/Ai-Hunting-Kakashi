@@ -155,8 +155,11 @@ def resolve(registry: dict, scenario: str) -> list[str]:
 
     if scenario in registry.get("aliases", {}):
         sid = registry["aliases"][scenario]
+        # Return the first SPECIFIC route containing the skill; never the
+        # aggregate 'full' route (which holds every skill) just because a skill's
+        # specific route happens to be defined after 'full' in the registry.
         for route, sids in routes.items():
-            if sid in sids:
+            if route != "full" and sid in sids:
                 return _merge_tech(list(sids), registry, scenario)
         return _merge_tech([sid], registry, scenario)
 

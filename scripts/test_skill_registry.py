@@ -227,6 +227,19 @@ class TestResolverQuality(unittest.TestCase):
         sids = sr.resolve(self.registry, "spring boot actuator exposed")
         self.assertTrue(any(s in sids for s in ("rce", "ssrf")), sids)
 
+    def test_alias_does_not_return_whole_catalog(self):
+        # Regression: alias branch must not fall through to the aggregate 'full'
+        # route (which holds every skill) just because a skill's specific route
+        # was defined after 'full' in the registry.
+        for scenario, expected in [("aspnet", "aspnet"),
+                                   ("cache-poisoning", "cache-poison"),
+                                   ("llm", "llm-ai"),
+                                   ("prompt-injection", "llm-ai")]:
+            sids = sr.resolve(self.registry, scenario)
+            self.assertLess(len(sids), 15,
+                            f"{scenario} -> {len(sids)} skills (full-catalog leak)")
+            self.assertIn(expected, sids, f"{scenario} -> {sids}")
+
     def test_foundation_prepended_and_survives_phase_filter(self):
         sids = sr.resolve_with_options(self.registry, "idor", mode="test",
                                        with_foundation=True)

@@ -161,9 +161,6 @@ sessions_spawn(
 )
 ```
 
-- Rules: isolated always; specific agentId always; narrow tools; task under
-  500 tokens.
-
 ## 8. Sub-Agent Result Handling & Synthesis
 
 - Every sub-agent returns a structured summary with fields: **Surface

@@ -212,6 +212,10 @@
   evidence intact; clean temp files.
 - **Quiet memory hold:** do not re-test or re-display old targets/bugs unless
   the user asks.
+- **Code-change discipline:** any change to this project's Python (`scripts/`,
+  `learning_engine/`, update pipeline) ships with updated tests, run green with
+  `pytest` before the change is done; keep `.github/workflows/` CI green. Never
+  skip or delete tests to make them pass.
 
 ## 14. Context & Session Budgets (circuit breakers)
 
