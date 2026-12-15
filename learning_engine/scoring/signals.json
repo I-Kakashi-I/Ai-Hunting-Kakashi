@@ -19,7 +19,13 @@
     "cors_reflects_origin": 0.05,
     "no_rate_limit": 0.05,
     "verbose_error": 0.02,
-    "missing_security_headers": 0.01
+    "missing_security_headers": 0.01,
+    "cross_tenant": 0.15,
+    "admin_bypass": 0.15,
+    "payment_impact": 0.15,
+    "sensitive_data": 0.12,
+    "state_changing": 0.10,
+    "chainable": 0.10
   },
   "policy": {
     "max_signal_weight": 0.50,
