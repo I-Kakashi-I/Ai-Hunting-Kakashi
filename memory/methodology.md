@@ -27,12 +27,16 @@ The operating methodology for hunts. Conservative, evidence-first, learning-driv
 1. One hypothesis at a time; skill playbook guides payloads.
 2. Non-destructive payloads first (AGENTS.md rule 4).
 3. Capture every meaningful request/response as evidence immediately.
-4. Stop at first confirmation; hand to validator.
+4. Confirm the server-side effect, then run the chain board (AGENTS.md §6)
+   before moving on — never stop at the first weakness; chain toward
+   cross-user / cross-tenant / admin / money / data impact, then hand validated
+   chains to reporting.
 
 ## 5. Verification
 
 1. Independent reproduction from clean state.
-2. Score per prioritization rubric; confidence >= 0.8 for P1/P2.
+2. Score per prioritization rubric; P1/P2 require finding state VALIDATED
+   (reproduced in ≥2 contexts) per AGENTS.md §10, not a bare confidence score.
 3. FPs -> `FALSE_POSITIVE_DB.md` with trigger pattern.
 
 ## 6. Learning

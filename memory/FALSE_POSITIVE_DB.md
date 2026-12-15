@@ -22,6 +22,12 @@ auto-downgrade to INFORMATIONAL, increment the row hit-count, and stop. On a
 miss, run the FP filter; if it is an FP, append a new row (pattern, class,
 benign explanation, confuser, date, hash) — the DB never shrinks.
 
+> **Heuristic, not proof.** `body-length` and the body substring are volatile on
+> dynamic responses (reflected input, nonces, timestamps, A/B content), so the
+> hash rarely re-matches on real apps and a miss is NOT evidence of novelty.
+> Always pair it with response-diff (baseline vs attack); never rely on the hash
+> alone to promote or dismiss.
+
 Example:
 
 ```
