@@ -13,14 +13,14 @@ $ARGUMENTS
 
 **Exploit-first mandate:** The objective is a reproducible, high-impact vulnerability. Recon, OSINT, JS analysis, and fuzzing are bounded support work. Once a usable surface exists, resolve its skills and test it immediately; do not wait for a complete inventory or spend the session collecting data without an exploit attempt.
 
-## Step 0: Owned-Account Login — MANDATORY BEFORE EVERYTHING
+## Step 0: Owned-Account Mail — MANDATORY BEFORE EVERYTHING (browser MCP, NO self-login)
 
-**Do NOT start any recon, scope lock, fuzzing, or testing before the mail inbox is logged in.**
+**Do NOT start any recon, scope lock, fuzzing, or testing before the mail inbox is open.**
 
-1. Read `login.md` at the workspace root — it contains the login credentials and the exact Chrome MCP login steps.
-2. Open the mail inbox via Chrome MCP (chrome-devtools-mcp / chrome browser tools): navigate to the mail URL, click "Sign in", select the sign-in tab, type the email and password from `login.md`, click Next until the inbox loads.
-3. Confirm the inbox is loaded before proceeding.
-4. If already logged in from a previous session, verify the inbox is open; do not re-login unnecessarily.
+1. Read `login.md` at the workspace root — it names the owned mail accounts and confirms the inboxes are ALREADY signed in in the connected Chrome. It holds NO password.
+2. Open the inbox via the browser MCP (chrome-devtools-mcp / chrome browser tools): navigate to `https://mail.google.com` (Gmail) or `https://mail.proton.me` (Proton) as needed. The accounts are already authenticated in the connected browser — do NOT open any sign-in page, do NOT enter an email or password, do NOT request credentials (NO self-login).
+3. Confirm the inbox is loaded before proceeding. If it is NOT already authenticated, STOP and ask the user to sign in to that account in their Chrome — never attempt a credential login yourself.
+4. Keep the target tab open; read OTPs / verification codes / magic links / reset links from the inbox in a separate tab.
 
 **Email policy (applies to the whole hunt):**
 - Use ONLY the owned account from `login.md`. Do NOT use temp-mail, guerrillamail, mohmal, or any other address.

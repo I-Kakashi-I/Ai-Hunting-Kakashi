@@ -5,6 +5,8 @@
 *.key
 cookies*
 *tokens*
+login.md
+accounts.md
 
 # Session data and logs
 logs/
