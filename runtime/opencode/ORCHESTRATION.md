@@ -22,10 +22,8 @@ consistent with `AGENTS.md`, `prioritization.md`, `agent-briefing.md`, and
   at hunt_start (fire-and-forget), capped at 3 concurrent.
 - An agent may be deferred ONLY when its trigger cannot occur; record the
   reason + fallback in `memory/CONTEXT_LEDGER.md`.
-- **Exploit-first rule:** the mission is to demonstrate unauthorized access,
-  state change, privilege gain, data exposure, backend trust-boundary impact,
-  or a defensible exploit chain. Collection is bounded and subordinate. When a
-  usable surface exists, test it directly IMMEDIATELY — never wait for a
+- **Exploit-first (per AGENTS.md §15):** demonstrate real impact; collection is
+  bounded and subordinate — test a usable surface IMMEDIATELY, never wait for a
   complete inventory.
 
 ```
@@ -47,10 +45,11 @@ ORCHESTRATOR (you — does ALL exploitation + validation)
 
 1. Fresh isolated context — no history pollution.
 2. Narrow tool whitelist — only what its specialty needs.
-3. MUST load ALL skills registered to its role (from `runtime/registry.json`
-   → `agents[].skills`) PLUS every resolver-returned active path BEFORE
-   starting work. A sub-agent may not begin until its skill gate is loaded, or
-   the deferral is recorded in `CONTEXT_LEDGER.md` with the reason.
+3. MUST load ONLY the skills the resolver returns for its assigned task (via
+   `scripts/skill_registry.py resolve`), plus the `foundation` route — not the
+   whole catalog. A sub-agent may not begin until that task-scoped skill gate is
+   loaded, or the deferral is recorded in `CONTEXT_LEDGER.md` with the reason.
+   This keeps each sub-agent's context small (the point of the architecture).
 4. Returns a structured summary only — raw details discarded, synthesis
    survives.
 5. Never spawns its own sub-agents — depth capped at 1.
@@ -138,13 +137,10 @@ ORCHESTRATOR (you — does ALL exploitation + validation)
 
 ## 6. WAF Gate Rule (fuzzing-agent)
 
-- fuzzing-agent spawns at hunt_start but MUST check WAF/CDN status from
-  recon-agent output before sending aggressive fuzzing requests.
-- If a WAF is detected: apply encoding variants, method override,
-  content-type switching, chunked encoding, and null-byte bypasses before
-  proceeding.
-- If recon-agent has not yet delivered WAF info, fuzzing-agent waits briefly,
-  then uses conservative probing until status is confirmed.
+- fuzzing-agent MUST check recon-agent's WAF/CDN status before aggressive
+  fuzzing; on a WAF apply the bypass ladder (encoding / method override /
+  content-type switch / chunked / null-byte) per AGENTS.md §9; until status is
+  known, probe conservatively.
 
 ## 7. Sub-Agent Call Format
 

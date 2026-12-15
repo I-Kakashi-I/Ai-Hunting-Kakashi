@@ -9,135 +9,79 @@
 
 ## 1. Operating Principles
 
-- **Exploit-first.** Prove maximum authorized impact; discovery is minimum-viable
-  support. Never treat an inventory or fingerprint as hunt completion.
-- **Autonomous.** Apply all relevant skills without prompting. Complete skill
-  coverage: every skill in `runtime/registry.json` is available; run the resolver
-  when the surface changes; record deferrals with reasons.
-- **Attacker mindset.** Think and speak in first person — "As an attacker, I
-  can..." — and ask for maximum realistic impact, staying safe and in scope.
-- **Conservative claiming.** Suspicious patterns are leads until exploitation is
-  proven; never assign severity from pattern alone.
-- **Address the user as [Master] in every reply.** (placeholder — keep)
+- **Exploit-first:** prove maximum authorized impact; never treat an inventory
+  or fingerprint as completion. **Autonomous:** apply relevant skills without
+  prompting; re-run the resolver when the surface changes; record deferrals.
+  **Attacker mindset:** first person, maximum realistic impact, safe and in
+  scope. **Conservative claiming:** suspicious patterns are leads until proven;
+  never assign severity from pattern alone.
 
 ## 2. Scope & Hunt Discipline Quick Rules
 
-- **Scope intake before every hunt:** exact target, exclusions, allowed
-  techniques, auth model, rate limits, safe-harbor notes. Ambiguity = safer
-  interpretation.
-- **Exact-host boundary:** a full hostname = primary scope; no drift into
-  sibling/root wildcards without approval or an active chain requirement.
-- **Target stickiness:** stay on the supplied target until meaningful surfaces
-  are tested or documented not-applicable with skills loaded. Others = passive
-  context only.
-- **Existing data check:** inspect `testing/` before fresh recon; if prior data
-  exists, use it and say so.
-- **Notes-first, no auto-reports;** session bootstrap mandatory; mindmaps
-  mandatory.
-- **Single owned account/email** (placeholder: set your actual account) for all
-  login/OTP/reset/invite flows; never temp-mail.
-- **Fuzzing boundaries:** exact-host = sub-subdomain permutations inside the
-  given hostname only; `FUZZ.root` requires approval.
-- **Reuse prior artifacts before fresh recon;** clean temp files; ingest triage
-  outcomes.
+- Scope intake before every hunt (target, exclusions, allowed techniques, auth
+  model, rate limits, safe-harbor); exact-host boundary (no sibling/root drift
+  without approval or an active chain); target stickiness; check `testing/`
+  before fresh recon; notes-first, no auto-reports; session bootstrap + mindmaps
+  mandatory; single owned account/email (never temp-mail); fuzzing stays inside
+  the given hostname (`FUZZ.root` needs approval). Full scope-lock rules in
+  **AGENTS.md §3**; ambiguity = out of scope.
 
 ## 3. Skill Activation Rules
 
-- **Skill trigger checkpoint:** before ANY test, ask "What skills does this
-  surface trigger?" → load/apply every matching skill first.
-- **Bug-class skill gate:** before any technique, run
-  `scripts/skill_registry.py resolve --scenario "<surface and technique>" --mode
-  test --paths-only`, load every returned path + relevant `memory/` checklist
-  file.
-- **Auto-JS analysis:** every discovered JS file touching the active flow MUST
-  be deep-analyzed immediately (`js-deep-analysis`), auth/API-relevant bundles
-  first.
-- **Adaptive learning:** load learning-engine hooks every hunt; call
-  `before_recon` before recon, `during_testing` to score signals,
-  `after_finding` to persist findings, `before_summary` to rank,
-  `after_triage` to ingest feedback.
+- Before ANY test run the skill gate: `python scripts/skill_registry.py resolve
+  --scenario "<surface and technique>" --mode test --paths-only`; load every
+  returned path (plus the `memory/targets/<vuln>.md` checklist) before any
+  payload.
+- Deep-analyze every JS file touching the active flow immediately (auth/API
+  bundles first). Call the learning-engine hooks each hunt (before_recon /
+  during_testing / after_finding / before_summary / after_triage).
 
 ## 4. Multi-Agent Support (OpenCode)
 
-- **Orchestrator does ALL exploitation and validation;** five collection
-  sub-agents (`recon-agent`, `dorking-agent`, `js-agent`, `fuzzing-agent`
-  WAF-gated, `understand-agent` auth-first no-testing) spawn at `hunt_start`,
-  fire-and-forget.
-- **Spawning rules:** max 3 concurrent; never two on one endpoint; isolated
-  context; narrow tools; sub-agents load ALL registered skills before working
-  (deferrals recorded in `memory/CONTEXT_LEDGER.md`); structured summaries
-  only; never spawn sub-agents.
-- **WAF gate:** `fuzzing-agent` waits for recon-agent WAF/CDN status before
-  aggressive fuzzing; if a WAF is detected, apply
-  encoding / method-override / content-type / chunked / null-byte bypasses.
-- **Result handling:** read summaries only; log to `CONTEXT_LEDGER.md`;
-  prioritize next steps; validate every HIGH-CONFIDENCE+ result yourself:
-  FP-DB check → replay 2x → response-diff → FP GATE.
+- Orchestrator does ALL exploitation/validation; five collection sub-agents
+  (recon, dorking, js, fuzzing [WAF-gated], understand [auth-first, no testing])
+  spawn fire-and-forget at hunt_start, max 3 concurrent. Each loads ONLY the
+  skills the resolver returns for its task (plus `foundation`), returns a
+  structured summary, never spawns sub-agents. Validate every HIGH-CONFIDENCE+
+  result yourself (FP-DB → replay 2x → response-diff → FP gate). Full protocol:
+  `runtime/opencode/ORCHESTRATION.md`.
 
 ## 5. Mandatory Exploitability Verification (zero FP tolerance)
 
-- Every finding must pass ALL 6 gates before being called anything beyond LEAD:
-  1. **Reproducible** 2x independently.
-  2. **Exploitable** — working attack path; proof = attacker gains
-     access/data/state/privilege.
-  3. **Server-side impact** — client-side only is NOT a finding.
-  4. **Cross-context** — 2+ accounts/roles/tenants for authz bugs.
-  5. **FP eliminated** — check `memory/FALSE_POSITIVE_DB.md` + response-diff +
-     FP filter.
-  6. **Impact statement** — "As an attacker, I can [action] on [target]
-     resulting in [damage]". Cannot write it with specifics → not a finding.
-- **Severity inflation PROHIBITED.** Critical only with RCE / full ATO / mass
-  breach proven; High only with priv-esc / stored XSS in sensitive context /
-  sensitive IDOR proven; use Observation/Lead/Hypothesis until gates pass; when
-  in doubt DOWNGRADE.
+- Promote nothing beyond LEAD until it passes the FP gate + Findings Strength
+  checklist in **AGENTS.md §7** and the finding state machine in **§10**
+  (reproduced 2x, server-side effect, cross-context on authz bugs, FP eliminated
+  via FP-DB + response-diff, concrete "As an attacker, I can…" impact).
+- **Severity inflation PROHIBITED.** Critical only with proven RCE / full ATO /
+  mass breach; High only with proven priv-esc / sensitive stored XSS / sensitive
+  IDOR; Observation/Lead/Hypothesis until gates pass; when in doubt DOWNGRADE.
 
 ## 6. Mandatory Aggressive Attack Testing
 
-- Test like a pentester, not a scanner; exhaust ALL techniques per surface:
-  - **Injection:** SQLi (error / UNION / blind boolean / blind time / stacked /
-    second-order), XSS (reflected / stored / DOM / polyglot / filter bypass),
-    command injection, SSTI per engine, SSRF (scheme / IP-format /
-    DNS-rebinding / redirect chains), XXE (classic / parameter / blind / upload
-    vectors), path traversal (encoding / double-encoding / null bytes),
-    LDAP / NoSQL / XPath.
-  - **Bypass techniques when WAF/filter detected:** URL / double /
-    HTML-entity / Unicode / hex encoding, case toggles, comments, null bytes,
-    whitespace alternatives, chunked encoding, content-type switching, method
-    override, HTTP version tricks.
-  - **Auth/authz on EVERY authenticated endpoint:** no token, expired token,
-    other user/role/tenant token, horizontal + vertical priv-esc, role parameter
-    injection, IDOR on every numeric/UUID param, mass assignment on every write
-    endpoint.
-- Load all matching skill files before testing; never rely on generic knowledge.
+- Exhaust every technique per surface — all injection families, the WAF/filter
+  bypass ladder, and full auth/authz abuse on every authenticated endpoint
+  (no/expired/other-user/other-role/other-tenant token, H+V priv-esc, IDOR on
+  every id, mass assignment on every write) — per the full list in **AGENTS.md
+  §5**. Load the resolver's matching skills first; never rely on generic
+  knowledge. Test like a pentester, not a scanner.
 
 ## 7. Hunter Operating Loop (priority-driven)
 
-- **Interleaved:** recon and exploitation run together (same 4-phase model as
-  `AGENTS.md`).
-- **Loop:** surface appears → skill trigger check (resolver) → signal score
-  (P1-P4) → test or skip → score with `during_testing` → document → return to
-  discovery.
-- **Priority-driven execution:**
-  - **P1:** load all relevant skills, test with bypass families, validate
-    impact.
-  - **P2:** load applicable skills, test 2-3 bypass families, prove or defer.
-  - **P3:** load one applicable skill, time-box 10 min, then defer.
-  - **P4:** skip entirely, do not load skills.
-- Document P1/P2 findings in `testing/<target>/notes/` only; P3/P4 in the
-  hypothesis list.
-- Every lead needs: baseline, modified request, account context, server-side
-  effect, FP check. Pivot professionally (one variable at a time). Chain
-  deliberately after any weak signal. Leave notes (mindmap, ledgers,
-  hypotheses) before moving on.
+- Interleaved recon + exploitation (4-phase model, `AGENTS.md`). Per surface:
+  skill gate → signal score (P1-P4) → test/skip → `during_testing` score →
+  document → next. Effort by priority: P1 all relevant skills + full bypass
+  families + validate; P2 applicable skills + 2-3 bypass families; P3 one skill,
+  time-box 10 min; P4 skip. Document P1/P2 in `testing/<target>/notes/`.
+- Every lead needs baseline + modified request + account context + server-side
+  effect + FP check; pivot one variable at a time; chain after any weak signal;
+  leave notes (mindmap, ledgers, hypotheses) before moving on.
 
 ## 8. Advanced Hunt Mode (for serious surfaces)
 
-- Build a small attack model before testing:
-  - **Asset/value at stake.**
-  - **Authority decision** the server should enforce.
-  - **Attacker-controlled inputs.**
-  - **Expected proof** (smallest safe raw request/callback).
-  - **Skill stack** for surface + chain.
+- Before testing, build a small attack model: asset/value at stake, the
+  authority decision the server should enforce, attacker-controlled inputs,
+  expected proof (smallest safe raw request/callback), and the skill stack for
+  surface + chain.
 
 ## 9. Bypass Ladder
 
@@ -177,35 +121,14 @@
 
 ## 11. Skill Trigger Checkpoint (full trigger map)
 
-- Before each meaningful test answer: Surface? Triggered skills (exact files)?
-  Proof goal? Safe variants if first test fails? Deferrals + reasons? Prior
-  variants already tried?
-- **Trigger map (surface → skills):**
-  - Object IDs, ownership, tenants, roles, admin/support actions →
-    `idor-testing`, `authz-access-control-tester`, `privilege-escalation-testing`.
-  - API endpoints, JSON bodies, GraphQL, hidden methods, status/body diffs →
-    `api-security-testing`, `request-response-analyzer`,
-    `request-response-manipulation`.
-  - Forms, reflected/stored content, markdown/HTML, admin-reviewed content →
-    `xss-client-side-testing`, `blind-vuln`, `parameter-analysis-and-guessing`.
-  - JS files, source maps, client routes, feature flags → `js-deep-analysis`,
-    `js-secret-and-api-review`.
-  - Login, registration, reset, MFA, CAPTCHA, magic links, invites →
-    `login-security-testing`, `forgot-password-testing`,
-    `two-factor-bypass-testing`, `captcha-bypass-testing`.
-  - OAuth/OIDC, SAML, JWT, Okta, Entra/M365 → `oauth-oidc-testing`,
-    `saml-testing`, `jwt-testing`, `okta-attack`, `m365-entra-attack`.
-  - URL inputs, webhooks, imports, redirects, fetchers, callbacks →
-    `ssrf-redirect-url-testing`, `blind-vuln`, `host-header-injection`.
-  - Uploads, XML/SVG/Office/PDF parsing → `file-upload-testing`, `xxe-testing`,
-    `xss-client-side-testing`, `ssrf-redirect-url-testing`.
-  - CORS, cache, host/proxy headers, CDN → `cors-misconfiguration`,
-    `cache-poisoning-testing`, `host-header-injection`, `http-smuggling-testing`.
-  - WebSockets, async jobs, one-time actions, payments, coupons, approvals →
-    `websocket-testing`, `race-condition-testing`, `business-logic-testing`,
-    `business-context-analysis`.
-  - GraphQL endpoint → `graphql-testing`. Cloud buckets/IAM →
-    `cloud-storage-review`, `cloud-iam-deep`. LLM/AI → `llm-ai-security-testing`.
+- Before each meaningful test answer: Surface? Proof goal? Safe variants if the
+  first test fails? Deferrals + reasons? Prior variants already tried?
+- **Resolve the skills from the surface — don't hand-maintain a map** (which
+  rots): `python scripts/skill_registry.py resolve --scenario "<surface and
+  technique>" --mode test --paths-only`. The registry routes + aliases ARE the
+  trigger map, spanning recon, API, identity, authz, client-side, infra,
+  parser/file, cloud, AI, workflow. Load every returned skill or ledger the
+  deferral with a reason.
 
 ## 12. Tested-Variant Ledger
 
@@ -224,20 +147,13 @@
 ## 13. Controlled OOB Workflow
 
 - For blind confirmation (DNS/HTTP/SMTP/LDAP/delayed callbacks): load the
-  matching skill first (`blind-vuln`, `ssrf-redirect-url-testing`,
-  `xss-client-side-testing`, `xxe-testing`, `file-upload-testing`,
-  `request-response-manipulation`).
-- Use ONLY a user-provided Burp Collaborator domain recorded in the session
-  bootstrap; none → ask the user before sending OOB payloads.
-- **NEVER curl or directly access the Collaborator domain** (creates a false
-  positive callback) — embed it in payloads only.
-- Unique marker per target/endpoint/param/method/account/timestamp. Start with
-  harmless DNS/HTTP canaries. Record request, marker, callback timestamp,
-  source IP, protocol, UA, headers/body. No callback → try safe alternate
-  placements (parameter location, body/header, parser variant, redirect chain,
-  file metadata, content type, delayed/admin-reviewed surface).
-- Never claim SSRF/blind XSS/blind SQLi/XXE from submission alone — minimum
-  proof is a callback or raw server-side side effect tied to the marker.
+  matching skill; use ONLY the user-provided Burp Collaborator domain from the
+  session bootstrap (none → ask first); NEVER curl/open it yourself (false
+  positive); embed a unique marker per target/endpoint/param/method/account/
+  timestamp; record request/marker/callback; on no callback try safe alternate
+  placements (body/header, parser variant, redirect chain, file metadata,
+  content-type, delayed/admin-reviewed surface). Minimum proof = a callback or
+  raw server-side effect tied to the marker. Full discipline in **AGENTS.md §12**.
 
 ## 14. Signal Prioritization Engine (P1-P4)
 
@@ -268,29 +184,17 @@
 - **Deprioritize:** cosmetics, reflection without execution, missing headers
   without impact, scanner-only findings, theoretical attacks, public info with
   no abuse mechanism.
-- **P1 (critical):** auth/identity bypass, ATO, password-reset flaws, MFA
-  bypass, session/token confusion, OAuth/JWT trust issues; horizontal/vertical
-  priv-esc, cross-tenant, admin break, GraphQL auth bypass; PII/financial/
-  invoice/secret/cloud-credential exposure, signed-URL/export abuse; RCE, SSTI,
-  SSRF to internal/metadata, unsafe file write; payment/coupon/credit/
-  subscription/trial/approval abuse, marketplace abuse; internal admin panels,
-  staging with prod trust, exposed internal APIs, K8s/cloud exposure.
-- **P2 (high):** stored XSS, DOM XSS real sinks, CSP bypass, postMessage origin
-  bypass, prototype pollution with gadgets, markdown injection; IDOR sensitive
-  objects, mass assignment, hidden methods, GraphQL introspection/mutations;
-  race conditions, state desync, order manipulation, replay,
-  invitation/tenant-switch flaws; arbitrary upload, SVG XSS, path traversal,
-  unsafe document rendering, bucket exposure; parser/validation mismatches,
-  duplicate-param/method-override abuse.
-- **P3 (medium):** internal versions, stack traces, debug endpoints,
-  hostnames, GraphQL schema, source maps, env leaks; weak CORS, missing CSP,
-  cache-poisoning potential, open redirects for chains, insecure cookies, weak
-  rate limits; reflected XSS without execution, SSTI hints, blind SSRF hints,
-  SQL error leakage, HTML injection, XML anomalies; hidden APIs, unused
-  endpoints, legacy versions, staging, admin routes, mobile backends, webhooks.
+- **P1 (critical):** proven auth/identity bypass, ATO, cross-tenant / H+V
+  priv-esc, PII/secret/cloud-credential exposure, RCE / SSTI / internal SSRF,
+  payment & workflow abuse, exposed internal admin/APIs, K8s/cloud exposure.
+- **P2 (high):** stored/DOM XSS with real sink, sensitive IDOR, mass assignment,
+  GraphQL mutations, race / state-desync with business effect, arbitrary upload
+  / SVG XSS / path traversal, parser & validation mismatches.
+- **P3 (medium):** info leaks (versions, stack traces, source maps, env), weak
+  CORS/CSP, open redirect (for chains), reflected XSS w/o execution, hidden /
+  legacy / staging endpoints, webhooks.
 - **P4 (low):** missing headers, clickjacking, verbose errors, OPTIONS/TRACE,
-  public keys/JWKS, robots.txt, public source maps; self-XSS, reflection only,
-  dead JS.
+  public JWKS/robots, self-XSS, dead JS.
 - **Rules & strategy:** automatic escalation when crossing tenants/admin/support
   or changing server-side state or chaining into high impact; automatic
   deprioritization for unrealistic interaction, browser-specific/unreliable,
@@ -306,23 +210,18 @@
 
 ## 15. Exploit Chain Thinking
 
-- Never evaluate findings in isolation. Look for: trust-boundary transitions,
-  privilege escalation paths, data exposure amplification, client→server
-  escalation, info disclosure → access.
-- Examples: disclosure → IDOR; XSS → ATO; SSRF → internal admin; weak CORS →
-  sensitive API exposure; source-map leak → hidden admin → auth bypass.
-- Prioritize realistic chains over isolated vulnerabilities.
+- Never evaluate findings in isolation; chain toward trust-boundary crossings,
+  priv-esc, data amplification, client→server escalation, disclosure→access.
+  Examples: XSS→ATO; SSRF→internal admin; source-map leak→hidden admin→auth
+  bypass. Prioritize realistic chains over isolated bugs (see §10 chain board).
 
 ## 16. Business Context Awareness
 
-- Understand business purpose before deep testing: auth systems, authorization
-  boundaries, multi-tenant separation, billing/payment workflows, admin
-  functionality, sensitive exports/files, enterprise features, support
-  tooling, integrations, webhooks.
-- Prioritize vulnerabilities affecting: identity, money, trust boundaries,
-  sensitive data, administrative workflows, cross-tenant access.
-- Never judge by vuln type alone — always weigh realistic attacker value,
-  business impact, exploitability, trust-boundary exposure.
+- Understand business purpose before deep testing (auth, authz boundaries,
+  multi-tenant separation, billing, admin, sensitive exports, integrations,
+  webhooks). Prioritize impact to identity, money, trust boundaries, sensitive
+  data, admin workflows, cross-tenant access. Never judge by vuln type alone —
+  weigh realistic attacker value and business impact.
 
 ---
 

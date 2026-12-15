@@ -139,8 +139,9 @@
   - `recon-agent`, `dorking-agent`, `js-agent`,
     `fuzzing-agent` (WAF-gated), `understand-agent` (auth-first, **NO
     testing**, hands the live session to the orchestrator).
-- Sub-agents: isolated context, narrow tools, load their registered skills from
-  `runtime/registry.json` before working, return structured summaries only,
+- Sub-agents: isolated context, narrow tools, load ONLY the skills the resolver
+  returns for their task (plus `foundation`) before working — not the whole
+  catalog, return structured summaries only,
   **never spawn sub-agents**.
 - **WAF gate:** `fuzzing-agent` waits for recon-agent's WAF/CDN status before
   aggressive fuzzing; if a WAF is detected, apply
